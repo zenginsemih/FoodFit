@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="FoodFit: Türk ve dünya mutfaklarından tarifler, güvenli hareket rehberi ve dengeli beslenme bilgileri.">
+<link rel="canonical" href="https://zenginsemih.github.io/FoodFit/">
+<title>FoodFit | Gastronomi, Fitness ve Beslenme</title>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K6QDSHMF');</script>
+<!-- End Google Tag Manager -->
+
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z6CVFSK32P"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-Z6CVFSK32P');
+</script>
+
+<style>
+:root{--bg:#f4f7f3;--paper:#fff;--ink:#19372d;--muted:#687970;--green:#176b4b;--green2:#0e5038;--mint:#e3f2e9;--gold:#e8bd68;--line:#e1e9e2;--shadow:0 14px 38px #173b2b12;--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.shell{max-width:1200px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:27px;font-weight:950;letter-spacing:-1.4px;color:var(--green)}.brand span{color:var(--gold)}nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav a{padding:9px 13px;border-radius:999px;font-size:14px;font-weight:750;color:#40574c}nav a:hover,nav a:focus{background:var(--mint);color:var(--green)}
+.hero{margin:28px auto 20px;border-radius:30px;padding:clamp(30px,6vw,66px);background:radial-gradient(circle at 85% 20%,#ffffff22 0 8%,transparent 8.5%),linear-gradient(120deg,#103d2d,#1b7952 72%,#2b8b61);color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"🥗";position:absolute;right:7%;bottom:-25px;font-size:clamp(80px,15vw,170px);opacity:.15}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:900;color:#d2eadb}.hero h1{font-size:clamp(34px,5.5vw,62px);line-height:1.06;max-width:720px;margin:12px 0}.hero p{max-width:650px;color:#e0f1e6;margin:12px 0 24px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{border:0;border-radius:13px;padding:11px 16px;font-weight:850;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:var(--green2);transform:translateY(-1px)}.btn-light{background:#fff;color:var(--green)}.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink)}.btn-small{padding:8px 12px;font-size:13px}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px auto 38px}.quick a{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;gap:12px;align-items:center;box-shadow:var(--shadow);transition:.2s}.quick a:hover{transform:translateY(-3px)}.quick .ico{font-size:27px}.quick b{display:block}.quick small{color:var(--muted)}
+section.content{padding:30px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.section-head h2{font-size:clamp(25px,3vw,34px);line-height:1.15;margin:4px 0}.section-head p{margin:5px 0 0;color:var(--muted)}.kicker{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:950;color:var(--green)}.count{font-size:13px;font-weight:850;color:var(--green);white-space:nowrap}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.field{min-width:180px;flex:1;padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);outline:none}.field:focus{border-color:var(--green);box-shadow:0 0 0 3px #176b4b18}.toolbar select{max-width:230px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 20px}.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800;color:#496055}.chip.active,.chip:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.food-card,.move-card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:var(--shadow)}.food-card{display:flex;flex-direction:column;min-height:280px;transition:.2s}.food-card:hover{transform:translateY(-3px)}.food-visual{height:145px;display:grid;place-items:center;background:linear-gradient(135deg,#e1f1e7,#fbefd5);font-size:56px;position:relative;overflow:hidden}.food-visual img{width:100%;height:100%;object-fit:cover}.food-body{padding:14px;display:flex;flex:1;flex-direction:column}.pill{font-size:10px;font-weight:900;letter-spacing:.8px;color:var(--green);text-transform:uppercase}.food-body h3{font-size:17px;line-height:1.25;margin:5px 0}.food-body p{font-size:13px;color:var(--muted);margin:0 0 12px}.food-meta{font-size:11px;color:var(--muted);margin-top:auto;padding-bottom:10px}.food-body button{width:100%}.empty{grid-column:1/-1;text-align:center;background:#fff;border:1px dashed #b8c9bd;border-radius:18px;padding:35px;color:var(--muted)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:#fff;border:1px solid var(--line);border-radius:19px;padding:21px;box-shadow:var(--shadow)}.feature .emoji{font-size:31px}.feature h3{margin:6px 0}.feature p{color:var(--muted);font-size:14px;margin:4px 0 15px}.feature button{margin-top:5px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tab{border:1px solid var(--line);background:#fff;padding:9px 14px;border-radius:11px;font-weight:800;color:#476052}.tab.active{background:var(--green);border-color:var(--green);color:#fff}
+.move-card{padding:17px}.move-top{display:flex;align-items:center;gap:12px}.move-icon{width:54px;height:54px;border-radius:16px;background:var(--mint);display:grid;place-items:center;font-size:28px;flex:none}.move-card h3{margin:0;font-size:17px}.move-card p{font-size:13px;color:var(--muted);margin:10px 0}.move-card .meta{font-size:11px;color:var(--green);font-weight:850}
+.plan{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px}.day b{display:block;color:var(--green)}.day span{font-size:13px;color:var(--muted)}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px}.info-card h3{margin:4px 0 8px}.info-card p{margin:0;color:var(--muted);font-size:14px}
+.notice{padding:14px 16px;background:#fff7e6;border:1px solid #f1dfb8;border-radius:14px;color:#684f20;font-size:13px;margin:16px 0}
+.dashboard-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}.dash-stat{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px;box-shadow:var(--shadow)}.dash-stat strong{display:block;font-size:27px;color:var(--green)}.dash-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:15px}.dash-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}.dash-panel h3{margin:0 0 12px}.dash-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.dash-row:last-child{border-bottom:0}.dash-row small{display:block;color:var(--muted)}.dash-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dash-form label{font-size:12px;font-weight:800;color:var(--muted);display:grid;gap:5px}.dash-form .field{min-width:0;width:100%}.history-item{padding:10px 0;border-bottom:1px solid var(--line)}.history-item:last-child{border:0}.history-item small{color:var(--muted)}.dash-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.dash-empty{color:var(--muted);font-size:14px;padding:12px 0}
+.history-controls{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.history-controls button{font-size:12px}
+.ff-chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;align-items:end;min-height:155px;padding-top:12px}
+.ff-chart-col{display:flex;flex-direction:column;align-items:center;justify-content:end;gap:6px;min-width:0;height:145px}
+.ff-chart-bar-wrap{height:105px;width:100%;display:flex;align-items:end;justify-content:center;background:#f1f6f2;border-radius:9px 9px 4px 4px;overflow:hidden}
+.ff-chart-bar{width:65%;min-height:3px;background:linear-gradient(180deg,#56a77b,#176b4b);border-radius:7px 7px 0 0}
+.ff-chart-col small{font-size:10px;color:var(--muted);text-align:center}
+.ff-calendar-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.ff-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.ff-calendar-cell{min-height:48px;border:1px solid var(--line);border-radius:9px;padding:5px;background:#fff;font-size:12px}
+.ff-calendar-cell.muted{opacity:.35}.ff-calendar-cell.has-log{background:var(--mint);border-color:#9bc8aa;font-weight:850}.ff-calendar-cell.today{outline:2px solid var(--gold)}
+.ff-calendar-cell small{display:block;font-size:9px;color:var(--green);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ff-weekday{text-align:center;color:var(--muted);font-size:10px;font-weight:800;padding:3px}
+@media(max-width:650px){.ff-calendar-cell{min-height:40px;padding:3px;font-size:11px}.ff-calendar{gap:3px}.ff-chart{gap:4px}}
+@media(max-width:650px){.dashboard-grid,.dash-layout{grid-template-columns:1fr}.dash-form{grid-template-columns:1fr}}
+.modal{display:none;position:fixed;inset:0;z-index:50;background:#10251dcc;padding:18px;overflow:auto;align-items:center;justify-content:center}.modal.open{display:flex}.modal-box{background:#fff;border-radius:23px;width:min(760px,100%);max-height:92vh;overflow:auto;padding:clamp(18px,4vw,30px);position:relative;box-shadow:0 20px 80px #0003}.close{position:sticky;float:right;top:0;border:0;background:#edf3ef;border-radius:50%;width:38px;height:38px;font-size:23px;color:var(--ink);z-index:2}.modal h2{margin:4px 48px 8px 0;font-size:29px;line-height:1.15}.modal h3{margin:18px 0 6px}.modal ul,.modal ol{padding-left:22px}.modal li{margin:6px 0}.modal .sub{color:var(--muted);font-size:14px}.modal .detail-hero{border-radius:15px;background:linear-gradient(135deg,#e1f1e7,#fbefd5);padding:25px;text-align:center;font-size:54px;margin:12px 0}
+footer{margin-top:50px;padding:32px 0;text-align:center;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.feature-grid,.info-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column;padding-top:12px;padding-bottom:12px;gap:8px}nav{gap:3px}nav a{padding:7px 9px;font-size:12px}.quick{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.food-visual{height:105px;font-size:42px}.food-body{padding:11px}.food-body h3{font-size:14px}.food-body p{font-size:12px}.feature-grid,.info-grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.toolbar select{max-width:none}.plan{grid-template-columns:1fr}.hero{margin-top:16px;border-radius:22px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6QDSHMF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header><div class="shell nav"><a class="brand" href="#" aria-label="FoodFit ana sayfa">Food<span>Fit</span></a><nav aria-label="Ana menü"><a href="#gastronomi">Gastronomi</a><a href="#dunya">Dünya Mutfağı</a><a href="#fitness">Fitness</a><a href="#beslenme">Beslenme</a></nav></div></header>
+<main class="shell">
+<section class="hero"><div class="eyebrow">FoodFit • Eat smart, live well</div><h1>Lezzet, hareket ve iyi yaşam bir arada.</h1><p>Yöresel mutfakları keşfet, tarifleri adım adım incele, hareketleri güvenli biçimde öğren ve dengeli beslenme hakkında bilgi edin.</p><div class="hero-actions"><a class="btn btn-light" href="#gastronomi">Tarifleri keşfet <span>↗</span></a><a class="btn btn-outline" href="#fitness">Hareket rehberine git</a></div></section>
+<div class="quick"><a href="#gastronomi"><span class="ico">🍲</span><span><b>Türk mutfağı</b><small>Yöresel tarifler ve arama</small></span></a><a href="#fitness"><span class="ico">🏃</span><span><b>Hareket rehberi</b><small>Ev ve salon egzersizleri</small></span></a><a href="#beslenme"><span class="ico">🥑</span><span><b>Dengeli beslenme</b><small>Besin grupları ve alışkanlıklar</small></span></a></div>
+
+<section class="content" id="gastronomi">
+<div class="section-head"><div><div class="kicker">FoodFit Gastronomi</div><h2>Türk mutfağı arşivi</h2><p>Yemek adına, şehre, bölgeye veya kategoriye göre keşfet.</p></div><div class="count" id="trCount"></div></div>
+<div class="toolbar"><input class="field" id="trSearch" type="search" placeholder="Örn. mantı, Van, çorba..." aria-label="Türk yemeklerinde ara"><select class="field" id="trRegion" aria-label="Bölgeye göre filtrele"><option value="">Bütün bölgeler</option></select><select class="field" id="trCategory" aria-label="Kategoriye göre filtrele"><option value="">Bütün kategoriler</option></select></div>
+<div class="panel" id="trOnlineResearch" style="margin-top:18px;padding:18px">
+  <h3 style="margin:0 0 8px">İnternette araştır</h3>
+  <p class="sub">Türk mutfağı aramasına yazdığın kelimeyle çevrim içi kaynakları da tara.</p>
+  <div id="trOnlineResults" aria-live="polite"><p class="sub">Bir yemek adı yazınca çevrim içi sonuçlar burada görünür.</p></div>
+</div>
+<div class="grid" id="trGrid"></div>
+
+</section>
+
+<section class="content" id="dunya">
+<div class="section-head"><div><div class="kicker">World cuisine</div><h2>Dünya mutfakları</h2><p>Farklı ülkelerin bilinen yemeklerini ve temel tariflerini incele.</p></div><div class="count" id="worldCount"></div></div>
+<div class="toolbar"><input class="field" id="worldSearch" type="search" placeholder="Ülke veya yemek ara..." aria-label="Dünya yemeklerinde ara"><select class="field" id="worldCountry"><option value="">Bütün ülkeler</option></select></div>
+<div class="grid" id="worldGrid"></div>
+</section>
+
+<section class="content" id="fitness">
+<div class="section-head"><div><div class="kicker">Fitness academy</div><h2>Hareket ve egzersiz rehberi</h2><p>Hareketleri öğren, seviyene ve imkânlarına uygun genel içerikleri incele.</p></div></div>
+<div class="tabs" role="tablist" aria-label="Fitness bölümleri"><button class="tab active" data-fit-tab="home">Evde fitness</button><button class="tab" data-fit-tab="gym">Spor salonu</button><button class="tab" data-fit-tab="weekly">Haftalık hareket planı</button><button class="tab" data-fit-tab="dashboard">Kişisel panelim</button><button class="tab" data-fit-tab="safety">Güvenlik ve dinlenme</button></div>
+<div id="fitnessContent"></div>
+</section>
+
+<section class="content" id="beslenme">
+<div class="section-head"><div><div class="kicker">Nutrition guide</div><h2>Dengeli beslenme rehberi</h2><p>Besin çeşitliliği, öğün fikirleri ve gıda güvenliği hakkında genel bilgiler.</p></div></div>
+<div class="info-grid">
+<article class="info-card"><div class="emoji">🥦</div><h3>Dengeli tabak</h3><p>Sebze ve meyvelere, tahıl grubuna ve protein kaynaklarına yer ver. Süt ürünleri veya uygun alternatifleri de çeşitlilik içinde değerlendir. Tek bir öğün değil, genel beslenme düzeninin çeşitliliği önemlidir.</p></article>
+<article class="info-card"><div class="emoji">🍞</div><h3>Karbonhidrat</h3><p>Vücudun temel enerji kaynaklarından biridir. Tam tahıllar, bulgur, yulaf, patates, meyve ve baklagiller karbonhidrat içeren besinlerdir.</p></article>
+<article class="info-card"><div class="emoji">🥚</div><h3>Protein</h3><p>Kaslar ve dokuların yapımı ve onarımında görev alır. Yumurta, yoğurt, peynir, balık, et, mercimek ve nohut örnek kaynaklardır.</p></article>
+<article class="info-card"><div class="emoji">🥜</div><h3>Yağlar</h3><p>Enerji sağlar ve bazı vitaminlerin kullanılmasına yardımcı olur. Zeytinyağı, ceviz, fındık, avokado ve tohumlar yağ içeren besinlerdir.</p></article>
+<article class="info-card"><div class="emoji">🍎</div><h3>Lif, vitamin ve mineraller</h3><p>Sebze, meyve, baklagil ve tam tahıllar lif sağlar. Farklı renklerde sebze ve meyvelere yer vermek çeşitliliği artırır.</p></article>
+<article class="info-card"><div class="emoji">💧</div><h3>Su ve günlük alışkanlıklar</h3><p>Gün boyunca düzenli su iç. Susama, hava koşulları ve hareketlilik ihtiyacı etkileyebilir. Öğün atlamayı veya katı kısıtlamaları hedefleme.</p></article>
+</div>
+
+
+<h3 style="margin:28px 0 12px">Besin ve yemek ara</h3>
+<div class="panel" style="padding:18px" id="foodFinder">
+  <p class="sub">Bir besinin adını yaz; listemizdeki yaklaşık besin öğelerini ve pratik yemek fikirlerini gör.</p>
+  <input class="field" id="foodSearchInput" type="search" placeholder="Örn. mercimek, yoğurt, brokoli..." aria-label="Besin ara">
+  <div id="foodSearchResults" aria-live="polite" style="margin-top:14px">
+    <p class="sub">Aramak için bir besin adı yaz.</p>
+  </div>
+  <p class="sub">Bilgiler yaklaşık değerlerdir; tarif, marka, pişirme yöntemi ve porsiyona göre değişebilir.</p>
+</div>
+
+<h3 style="margin:28px 0 12px">Yemek günlüğüm</h3>
+<div class="panel" style="padding:18px" id="foodJournal">
+  <p class="sub">Yediğin öğünleri kaydet; seçtiğin besinlerin yaklaşık protein, karbonhidrat, yağ ve lif bilgilerini görüntüle. Değerler ürüne ve hazırlanış biçimine göre değişebilir.</p>
+  <div class="toolbar">
+    <select class="field" id="journalMeal" aria-label="Öğün türü">
+      <option>Kahvaltı</option><option>Öğle</option><option>Akşam</option><option>Ara öğün</option>
+    </select>
+    <select class="field" id="journalFood" aria-label="Besin seç">
+      <option value="">Besin seç</option>
+      <option value="Yumurta (haşlanmış)">Yumurta (haşlanmış)</option>
+      <option value="Yoğurt">Yoğurt</option>
+      <option value="Beyaz peynir">Beyaz peynir</option>
+      <option value="Tavuk (pişmiş)">Tavuk (pişmiş)</option>
+      <option value="Somon (pişmiş)">Somon (pişmiş)</option>
+      <option value="Mercimek (haşlanmış)">Mercimek (haşlanmış)</option>
+      <option value="Nohut (haşlanmış)">Nohut (haşlanmış)</option>
+      <option value="Kuru fasulye (haşlanmış)">Kuru fasulye (haşlanmış)</option>
+      <option value="Bulgur (pişmiş)">Bulgur (pişmiş)</option>
+      <option value="Pirinç pilavı">Pirinç pilavı</option>
+      <option value="Yulaf">Yulaf</option>
+      <option value="Tam buğday ekmeği">Tam buğday ekmeği</option>
+      <option value="Muz">Muz</option><option value="Elma">Elma</option>
+      <option value="Ceviz">Ceviz</option><option value="Patates (haşlanmış)">Patates (haşlanmış)</option>
+      <option value="Domates">Domates</option><option value="Brokoli">Brokoli</option>
+    </select>
+    <input class="field" id="journalGrams" type="number" min="1" max="2000" step="1" placeholder="Miktar (gram)" inputmode="numeric">
+    <button class="btn" type="button" id="journalAdd">Öğüne ekle</button>
+  </div>
+  <p id="journalMessage" class="sub" role="status" aria-live="polite"></p>
+  <div class="info-grid" id="journalTotals" aria-live="polite"></div>
+  <div id="journalEntries"></div>
+  <p class="sub">Not: Bu günlük kalori veya kilo hedefi oluşturmaz. Besin değerleri yaklaşık bilgilendirme amaçlıdır.</p>
+</div>
+
+<h3 style="margin:28px 0 12px">Öğün fikirleri</h3>
+<div class="tabs" role="tablist" aria-label="Öğün seçimi"><button class="tab active" data-meal="Kahvaltı">Kahvaltı</button><button class="tab" data-meal="Öğle">Öğle</button><button class="tab" data-meal="Akşam">Akşam</button><button class="tab" data-meal="Ara öğün">Ara öğün</button></div>
+<div class="panel" style="padding:18px" id="mealIdeas" aria-live="polite"></div>
+<h3 style="margin:28px 0 12px">Tercih ve alerji notları</h3>
+<div class="panel" style="padding:18px">
+<p class="sub">Aşağıdaki seçimler yalnızca ekranda gösterilen genel öğün fikirlerini filtreler. Ciddi alerjilerde ürün etiketi, çapraz bulaşma ve uzman önerisi ayrıca kontrol edilmelidir.</p>
+<div class="toolbar"><select class="field" id="foodPref"><option value="all">Tüm beslenme tercihleri</option><option value="vegetarian">Vejetaryen fikirler</option><option value="vegan">Vegan fikirler</option></select><select class="field" id="allergy"><option value="">Alerjen filtresi seçme</option><option value="gluten">Gluten içerenleri gizle</option><option value="dairy">Süt ürünü içerenleri gizle</option><option value="egg">Yumurta içerenleri gizle</option><option value="nuts">Sert kabuklu yemiş içerenleri gizle</option></select></div>
+<div id="filteredMeals" class="info-grid"></div>
+</div>
+<div class="notice"><b>Önemli sağlık notu:</b> FoodFit; boy ve kiloya göre kilo verme/kilo alma hedefi, kalori kısıtlaması veya kişisel diyet planı oluşturmaz. Özellikle büyüme çağında beslenme ve beden gelişimi kişiye özeldir. Kilo veya beslenme kaygıları için ebeveyn/veli ve doktor ya da diyetisyen desteği alın. İçerikler genel eğitim amaçlıdır.</div>
+</section>
+</main>
+<footer><div class="shell"><b>FoodFit • Eat Smart, Live Well</b><br>Tarifler yöreye ve aile geleneğine göre değişebilir. Egzersiz ve beslenme içerikleri tıbbi öneri yerine geçmez.</div></footer>
+
+<div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="modalClose" aria-label="Pencereyi kapat">×</button><div id="modalContent"></div></div></div>
+
+<script>
+"use strict";
+
+/* Tarif verileri: ölçüler ve yöntemler editoryal tarif kayıtlarıdır.
+   Kataloğa yeni tarif eklemek için aynı şemada yeni kayıt girilebilir. */
+const turkishRecipes = [
+{id:"adana",name:"Adana kebap",city:"Adana",region:"Akdeniz",category:"Ana yemek",emoji:"🍢",servings:4,time:"35 dk",ingredients:["600 g orta yağlı kuzu kıyma","1 tatlı kaşığı pul biber","1 çay kaşığı tuz","1 küçük kapya biber (çok ince kıyılmış, isteğe bağlı)"],steps:["Kıymayı tuz ve pul biberle geniş bir kapta yoğurun.","Karışımı eşit parçalara ayırıp şişlere yayın.","Önceden ısıtılmış ızgarada çevirerek tamamen pişirin.","Lavaş, közlenmiş sebze ve yeşillikle servis edin."]},
+{id:"mantı",name:"Kayseri mantısı",city:"Kayseri",region:"İç Anadolu",category:"Hamur işi",emoji:"🥟",servings:4,time:"90 dk",ingredients:["3 su bardağı un","1 yumurta","Yaklaşık 1 su bardağı su","250 g kıyma","1 küçük soğan","Tuz ve karabiber","2 su bardağı yoğurt","1 diş sarımsak","2 yemek kaşığı tereyağı","1 tatlı kaşığı kuru nane"],steps:["Un, yumurta, su ve tuzla sertçe bir hamur yoğurun; üzerini örtüp dinlendirin.","Kıymayı rendelenmiş soğan, tuz ve karabiberle karıştırın.","Hamuru ince açıp küçük kareler kesin; içlerine az kıyma koyup kapatın.","Mantıları kaynayan tuzlu suda yumuşayana kadar haşlayın.","Sarımsaklı yoğurt ve naneli tereyağıyla servis edin."]},
+{id:"iskender",name:"İskender kebap",city:"Bursa",region:"Marmara",category:"Ana yemek",emoji:"🥙",servings:4,time:"45 dk",ingredients:["500 g ince dilimlenmiş dana veya kuzu eti","2 adet tırnak pide","2 yemek kaşığı tereyağı","2 su bardağı domates rendesi","1 yemek kaşığı salça","1 su bardağı yoğurt","Tuz ve karabiber"],steps:["Domates rendesi ve salçayı az suyla pişirerek sos hazırlayın.","Etleri tavada veya ızgarada tamamen pişirin.","Pideleri küp doğrayıp servis tabağına yerleştirin.","Üzerine sıcak domates sosu ve eti ekleyin.","Yoğurt ve eritilmiş tereyağıyla servis edin."]},
+{id:"etli-ekmek",name:"Konya etli ekmek",city:"Konya",region:"İç Anadolu",category:"Hamur işi",emoji:"🥖",servings:4,time:"50 dk",ingredients:["500 g un","300 ml ılık su","1 tatlı kaşığı kuru maya","300 g dana kıyma","1 soğan","2 domates","2 sivri biber","Tuz ve karabiber"],steps:["Un, maya, su ve tuzla yumuşak hamur yoğurup mayalanmaya bırakın.","Kıyma, ince doğranmış soğan, domates ve biberi karıştırın.","Hamuru ince ve uzun açın; harcı yüzeye yayın.","Önceden ısıtılmış yüksek sıcaklıktaki fırında hamur pişip kenarları kızarana kadar pişirin.","Dilimleyerek sıcak servis edin."]},
+{id:"cag",name:"Cağ kebabı",city:"Erzurum",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍖",servings:4,time:"60 dk + dinlendirme",ingredients:["800 g kuzu but","1 soğan","1 çay kaşığı tuz","1 çay kaşığı karabiber","1 yemek kaşığı yoğurt"],steps:["Eti ince yapraklar halinde kesin.","Soğan suyu, yoğurt, tuz ve karabiberle harmanlayıp buzdolabında dinlendirin.","Etleri yatay şişe kat kat dizin.","Döner ateşinde veya uygun ızgarada dış yüzeyi pişirerek ince dilimler alın.","Etin tamamen piştiğinden emin olarak sıcak servis edin."]},
+{id:"manti-kurut",name:"Cimcik",city:"Kütahya",region:"Ege",category:"Hamur işi",emoji:"🍝",servings:4,time:"55 dk",ingredients:["3 su bardağı un","1 yumurta","Yaklaşık 1 su bardağı su","Tuz","1 su bardağı yoğurt","2 yemek kaşığı tereyağı"],steps:["Un, yumurta, su ve tuzla hamur yoğurun.","Hamuru ince açıp küçük dikdörtgenler kesin.","Parçaları ortadan hafifçe bastırarak cimcik biçimi verin.","Tuzlu kaynar suda haşlayıp süzün.","Yoğurt ve eritilmiş tereyağıyla servis edin."]},
+{id:"beyran",name:"Beyran çorbası",city:"Gaziantep",region:"Güneydoğu Anadolu",category:"Çorba",emoji:"🍲",servings:4,time:"2 saat",ingredients:["400 g kuzu gerdan","1 çay bardağı pirinç","4 diş sarımsak","1 tatlı kaşığı pul biber","2 yemek kaşığı tereyağı","Tuz ve karabiber"],steps:["Kuzu etini üzerini geçecek suyla yumuşayana kadar haşlayın; suyunu ayırın.","Eti liflerine ayırın.","Pirinci et suyunda yumuşayana kadar pişirin.","Et, ezilmiş sarımsak ve baharatları ekleyip birlikte kaynatın.","Tereyağında pul biberi kısa süre çevirip çorbanın üzerine ekleyin."]},
+{id:"ezogelin",name:"Ezogelin çorbası",city:"Gaziantep",region:"Güneydoğu Anadolu",category:"Çorba",emoji:"🥣",servings:4,time:"40 dk",ingredients:["1 su bardağı kırmızı mercimek","2 yemek kaşığı ince bulgur","1 yemek kaşığı pirinç","1 soğan","1 yemek kaşığı salça","1 yemek kaşığı tereyağı","Nane, pul biber, tuz"],steps:["Mercimek, bulgur ve pirinci yıkayın.","Doğranmış soğanı tereyağında yumuşatıp salçayı ekleyin.","Bakliyatları ve yaklaşık 6 su bardağı sıcak suyu tencereye alın.","Taneler yumuşayana kadar pişirin; kıvamı gerekirse sıcak suyla ayarlayın.","Nane ve pul biberle tatlandırıp sıcak servis edin."]},
+{id:"tarhana",name:"Tarhana çorbası",city:"Uşak / Anadolu",region:"Ege",category:"Çorba",emoji:"🥣",servings:4,time:"25 dk",ingredients:["4 yemek kaşığı tarhana","1 yemek kaşığı tereyağı","1 yemek kaşığı domates salçası","5 su bardağı su veya et suyu","Nane ve tuz"],steps:["Tarhanayı bir miktar soğuk suyla ezerek açın.","Tencerede tereyağı ve salçayı kısa süre kavurun.","Tarhanayı ve kalan suyu ekleyip karıştırın.","Kısık-orta ateşte karıştırarak koyulaşana kadar pişirin.","Nane ekleyip sıcak servis edin."]},
+{id:"muhlama",name:"Mıhlama / Kuymak",city:"Trabzon",region:"Karadeniz",category:"Kahvaltılık",emoji:"🧀",servings:3,time:"20 dk",ingredients:["2 yemek kaşığı tereyağı","3 yemek kaşığı mısır unu","1,5 su bardağı sıcak su","200 g telli kolot peyniri"],steps:["Tereyağını tavada eritin.","Mısır ununu ekleyip kokusu çıkana kadar kavurun.","Sıcak suyu azar azar ekleyerek pürüzsüz kıvam elde edin.","Peyniri ekleyip eriyene kadar karıştırın.","Sıcakken servis edin."]},
+{id:"menemen",name:"Menemen",city:"Türkiye geneli",region:"Ege",category:"Kahvaltılık",emoji:"🍳",servings:2,time:"20 dk",ingredients:["3 yumurta","2 domates","2 yeşil biber","1 yemek kaşığı zeytinyağı","Tuz ve karabiber"],steps:["Biberleri doğrayıp zeytinyağında yumuşatın.","Kabukları isteğe göre soyulmuş domatesleri ekleyip suyunu biraz çektirin.","Yumurtaları ekleyin ve istediğiniz kıvama gelene kadar pişirin.","Tuz ve karabiberle tatlandırıp sıcak servis edin."]},
+{id:"yaprak-sarma",name:"Zeytinyağlı yaprak sarma",city:"Ege",region:"Ege",category:"Zeytinyağlı",emoji:"🍃",servings:6,time:"75 dk",ingredients:["300 g salamura asma yaprağı","1,5 su bardağı pirinç","2 soğan","Yarım su bardağı zeytinyağı","Kuş üzümü ve dolmalık fıstık","Nane, yenibahar, karabiber, tuz","1 limon"],steps:["Yaprakları tuzunu azaltmak için sıcak sudan geçirip süzün.","Soğanı zeytinyağında yumuşatın; pirinç, fıstık ve baharatları ekleyin.","Bir miktar sıcak su ekleyip pirinci yarı kıvamda pişirin; soğutun.","İç harcı yapraklara koyup sarın ve tencereye dizin.","Limon, zeytinyağı ve sıcak su ekleyip kısık ateşte pirinç yumuşayana kadar pişirin."]},
+{id:"karnıyarık",name:"Karnıyarık",city:"Anadolu",region:"İç Anadolu",category:"Ana yemek",emoji:"🍆",servings:4,time:"60 dk",ingredients:["4 orta boy patlıcan","250 g kıyma","1 soğan","2 domates","2 yeşil biber","1 yemek kaşığı salça","Tuz, karabiber"],steps:["Patlıcanları alacalı soyup kısa süre tuzlu suda bekletin ve kurulayın.","Patlıcanları fırında yumuşatın.","Soğanı kavurup kıymayı ekleyin; tamamen pişince domates, biber ve baharatları katın.","Patlıcanları ortadan açıp harcı paylaştırın.","Az salçalı sıcak su ekleyerek fırında sebzeler yumuşayana kadar pişirin."]},
+{id:"imam",name:"İmam bayıldı",city:"İzmir",region:"Ege",category:"Zeytinyağlı",emoji:"🍆",servings:4,time:"55 dk",ingredients:["4 patlıcan","3 soğan","3 domates","4 diş sarımsak","Yarım su bardağı zeytinyağı","Maydanoz, tuz, karabiber"],steps:["Patlıcanları alacalı soyup tuzlu suda bekletin.","Soğan ve sarımsağı zeytinyağında yumuşatın; domates ve maydanozu ekleyin.","Patlıcanları fırında veya tavada yumuşatın.","Ortalarını açıp soğanlı harcı doldurun.","Az suyla kısık ateşte veya fırında pişirip soğuk/ılık servis edin."]},
+{id:"perde",name:"Perde pilavı",city:"Siirt",region:"Güneydoğu Anadolu",category:"Pilav",emoji:"🍚",servings:6,time:"90 dk",ingredients:["2 su bardağı pirinç","300 g tavuk","3 yemek kaşığı tereyağı","Badem ve kuş üzümü","2,5 su bardağı tavuk suyu","Hamur için un, yumurta, yoğurt ve yağ"],steps:["Tavuğu haşlayıp didikleyin; suyunu ayırın.","Pirinci tereyağında kavurup tavuk suyu, tavuk, badem ve kuş üzümünü ekleyin; suyunu çekene kadar pişirin.","Hamur malzemelerini yoğurup açın.","Yağlanmış derin kalıbı hamurla kaplayın ve pilavı içine doldurun.","Üzerini hamurla kapatıp önceden ısıtılmış fırında hamur kızarana kadar pişirin."]},
+{id:"hamsi",name:"Hamsili pilav",city:"Trabzon",region:"Karadeniz",category:"Pilav",emoji:"🐟",servings:5,time:"60 dk",ingredients:["700 g ayıklanmış hamsi","1,5 su bardağı pirinç","2 soğan","2 yemek kaşığı tereyağı","Maydanoz, dereotu, karabiber, tuz"],steps:["Hamsileri temizleyip yıkayın ve süzün.","Soğanı tereyağında yumuşatın; pirinci ekleyip kavurun.","Sıcak su ve baharatları ekleyip pirinç yarı kıvamda pişince yeşillikleri katın.","Fırın kabını yağlayıp hamsilerin bir bölümünü tabana ve kenarlara dizin.","Pilavı yerleştirip kalan hamsilerle kapatın; fırında hamsiler pişene kadar pişirin."]},
+{id:"icli",name:"İçli köfte",city:"Gaziantep / Hatay",region:"Güneydoğu Anadolu",category:"Hamur işi",emoji:"🥮",servings:6,time:"90 dk",ingredients:["2 su bardağı ince bulgur","1 su bardağı irmik","300 g kıyma","2 soğan","Ceviz içi","Biber salçası, kimyon, tuz"],steps:["Bulgur ve irmiği sıcak suyla ıslatıp şişmeye bırakın.","Soğan ve kıymayı kavurup ceviz ve baharatlarla iç harcı hazırlayın; soğutun.","Bulgurlu dış harcı yoğurup azar azar suyla şekil alabilir hale getirin.","Elinizi ıslatarak harçtan parçalar alıp içini açın, iç harç koyup kapatın.","Köfteleri kontrollü biçimde kızartın veya haşlayarak servis edin."]},
+{id:"cigkofte",name:"Etsiz çiğ köfte",city:"Şanlıurfa",region:"Güneydoğu Anadolu",category:"Meze",emoji:"🌶️",servings:6,time:"45 dk",ingredients:["2 su bardağı ince bulgur","1 soğan","2 yemek kaşığı isot","1 yemek kaşığı biber salçası","1 yemek kaşığı domates salçası","Limon suyu, nar ekşisi, kimyon, tuz","Maydanoz ve taze soğan"],steps:["İnce bulguru geniş bir tepsiye alın.","Rendelenmiş soğan, isot, salçalar ve baharatları ekleyin.","Azar azar su ve limon suyu ekleyerek bulgur yumuşayana kadar yoğurun.","Nar ekşisi ve ince kıyılmış yeşillikleri ekleyip karıştırın.","Elinizle şekil verip marul ve limonla servis edin."]},
+{id:"mercimek",name:"Mercimek köftesi",city:"Anadolu",region:"İç Anadolu",category:"Meze",emoji:"🟠",servings:6,time:"40 dk",ingredients:["1 su bardağı kırmızı mercimek","1,5 su bardağı ince bulgur","1 soğan","2 yemek kaşığı zeytinyağı","1 yemek kaşığı salça","Maydanoz, taze soğan, kimyon, tuz"],steps:["Mercimeği yıkayıp üzerini geçecek suyla yumuşayana kadar pişirin.","Ocaktan alıp ince bulguru ekleyin; kapağı kapalı şekilde şişmeye bırakın.","Soğanı zeytinyağında kavurup salçayı ekleyin.","Soğanlı karışımı mercimeğe katıp baharatlarla yoğurun.","Yeşillikleri ekleyip şekil verin."]},
+{id:"kuru-fasulye",name:"Kuru fasulye",city:"Türkiye geneli",region:"İç Anadolu",category:"Bakliyat",emoji:"🫘",servings:4,time:"75 dk + ıslatma",ingredients:["2 su bardağı kuru fasulye","1 soğan","1 yemek kaşığı salça","2 yemek kaşığı sıvı yağ","Tuz ve karabiber"],steps:["Fasulyeleri bir gece önceden suda bekletin ve süzün.","Soğanı yağda yumuşatıp salçayı ekleyin.","Fasulyeleri ve üzerini geçecek sıcak suyu ekleyin.","Fasulyeler yumuşayana kadar pişirin; gerekirse sıcak su ilave edin.","Tuzunu sonlara doğru ayarlayıp pilavla servis edin."]},
+{id:"ankara-tava",name:"Ankara tava",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍛",servings:4,time:"60 dk",ingredients:["500 g kuzu kuşbaşı","1,5 su bardağı arpa şehriye","1 soğan","1 domates","1 yeşil biber","2 yemek kaşığı tereyağı","Et suyu, tuz ve karabiber"],steps:["Kuzu etini tencerede mühürleyip üzerini geçecek suyla yumuşayana kadar pişirin.","Soğan, domates ve biberi tereyağında kavurun.","Arpa şehriyeyi ekleyip kısa süre kavurun.","Etleri ve ölçülü et suyunu ekleyin.","Şehriye suyunu çekip yumuşayana kadar pişirin; dinlendirip servis edin."]},
+{id:"van-kavut",name:"Van kavutu",city:"Van",region:"Doğu Anadolu",category:"Kahvaltılık",emoji:"🌾",servings:4,time:"20 dk",ingredients:["1 su bardağı kavut unu (kavrulmuş tahıl unu)","2 yemek kaşığı tereyağı","2 yemek kaşığı bal veya pekmez","Az miktarda sıcak su"],steps:["Tereyağını tavada eritin.","Kavut ununu ekleyip kokusu belirginleşene kadar kısık ateşte karıştırın.","Kıvamı ayarlamak için azar azar sıcak su ekleyin.","Ocaktan alıp bal veya pekmezle servis edin."]},
+{id:"van-keser",name:"Van usulü otlu peynirli kahvaltı tabağı",city:"Van",region:"Doğu Anadolu",category:"Kahvaltılık",emoji:"🧀",servings:4,time:"10 dk",ingredients:["Van otlu peyniri","Yumurta","Zeytin","Domates ve salatalık","Ceviz","Taze ekmek"],steps:["Peyniri servislik dilimleyin.","Sebzeleri yıkayıp doğrayın.","Yumurtayı isteğe göre haşlayarak veya tavada tamamen pişirerek hazırlayın.","Peynir, zeytin, ceviz ve sebzelerle birlikte kahvaltı tabağı oluşturun."]},
+{id:"sac-kavurma",name:"Sac kavurma",city:"Erzurum / Anadolu",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🥘",servings:4,time:"45 dk",ingredients:["600 g kuzu kuşbaşı","2 sivri biber","2 domates","1 soğan","2 yemek kaşığı tereyağı","Tuz, karabiber, kekik"],steps:["Sac veya geniş tabanlı tavayı ısıtın.","Etleri ekleyip suyunu salıp çekene kadar pişirin.","Tereyağı ve doğranmış soğanı ekleyin.","Biber ve domatesleri ilave edip sebzeler yumuşayana kadar pişirin.","Etin tamamen piştiğini kontrol edip sıcak servis edin."]},
+{id:"sutlac",name:"Fırın sütlaç",city:"Türkiye geneli",region:"Karadeniz",category:"Tatlı",emoji:"🍮",servings:6,time:"55 dk",ingredients:["1 litre süt","Yarım su bardağı pirinç","1,5 su bardağı su","1 su bardağı şeker","2 yemek kaşığı nişasta","Vanilya"],steps:["Pirinci suyla yumuşayana kadar haşlayın.","Süt ve şekeri ekleyip karıştırarak kaynama noktasına getirin.","Nişastayı az soğuk suyla açıp tencereye ekleyin; kıvam alana kadar pişirin.","Kaselere paylaştırıp fırın tepsisine dizin.","Üstleri renk alana kadar fırının üst ızgarasında pişirin; soğutup servis edin."]},
+{id:"baklava",name:"Antep baklavası",city:"Gaziantep",region:"Güneydoğu Anadolu",category:"Tatlı",emoji:"🍯",servings:8,time:"120 dk",ingredients:["40 baklavalık yufka","250 g sade yağ veya tereyağı","250 g Antep fıstığı","Şerbet için 3 su bardağı şeker ve 2,5 su bardağı su","Birkaç damla limon"],steps:["Şeker ve suyu kaynatıp limon ekleyerek şerbeti hazırlayın; soğutun.","Yufkaları yağlanmış tepsiye kat kat serin, aralara eritilmiş yağ sürün.","Orta kata çekilmiş fıstığı yayın; yufkaları katlamaya devam edin.","Baklavayı dilimleyip kalan yağı üzerine gezdirin.","Önceden ısıtılmış fırında altı ve üstü kızarana kadar pişirin; soğuk şerbeti sıcak tatlıya dökün."]},
+{id:"piyaz",name:"Antalya piyazı",city:"Antalya",region:"Akdeniz",category:"Salata",emoji:"🥗",servings:4,time:"20 dk",ingredients:["2 su bardağı haşlanmış kuru fasulye","3 yemek kaşığı tahin","1 limon suyu","2 diş sarımsak","2 yemek kaşığı sirke","Domates, maydanoz, haşlanmış yumurta"],steps:["Tahin, limon, ezilmiş sarımsak, sirke ve az suyu karıştırın.","Haşlanmış fasulyeleri sosla harmanlayın.","Domates ve maydanozu doğrayıp ekleyin.","İsteğe göre haşlanmış yumurta dilimleriyle servis edin."]},
+{id:"hunkar",name:"Hünkâr beğendi",city:"İstanbul",region:"Marmara",category:"Ana yemek",emoji:"🍆",servings:4,time:"70 dk",ingredients:["500 g kuzu kuşbaşı","2 patlıcan","2 yemek kaşığı tereyağı","1 yemek kaşığı un","1 su bardağı süt","Yarım su bardağı rendelenmiş kaşar","Soğan, domates, tuz"],steps:["Patlıcanları közleyip kabuklarını soyun ve ezin.","Etleri soğanla kavurup domates ve sıcak su ekleyerek yumuşayana kadar pişirin.","Ayrı tencerede tereyağı ve unu kavurup sütü ekleyin.","Patlıcanı ve kaşarı ekleyip pürüzsüz beğendi hazırlayın.","Beğendiyi tabağa yayıp üzerine et yemeğini yerleştirin."]},
+{id:"gozleme",name:"Ispanaklı gözleme",city:"Anadolu",region:"İç Anadolu",category:"Hamur işi",emoji:"🫓",servings:4,time:"45 dk",ingredients:["3 su bardağı un","1 su bardağı ılık su","1 tatlı kaşığı tuz","300 g ıspanak","150 g beyaz peynir","1 soğan"],steps:["Un, su ve tuzla hamur yoğurup dinlendirin.","Ispanak ve soğanı doğrayıp tavada soldurun; soğuyunca peynirle karıştırın.","Hamuru bezelere ayırıp ince açın.","İç harcı koyup katlayın.","Yağsız veya çok az yağlı tavada iki yüzünü pişirin."]},
+{id:"import-adana-1",name:"Adana kebabı",city:"Adana",region:"Akdeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-2",name:"Yüksük çorbası",city:"Adana",region:"Akdeniz",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-3",name:"İçli köfte",city:"Adana",region:"Akdeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-4",name:"Fellah köftesi",city:"Adana",region:"Akdeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-5",name:"Analı kızlı",city:"Adana",region:"Akdeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-6",name:"Taş kadayıf",city:"Adana",region:"Akdeniz",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-7",name:"Bici bici",city:"Adana",region:"Akdeniz",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-8",name:"Mahluta çorbası",city:"Adana",region:"Akdeniz",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-9",name:"Humus",city:"Adana",region:"Akdeniz",category:"Meze",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-10",name:"Sıkma",city:"Adana",region:"Akdeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-11",name:"Mumbar dolması",city:"Adana",region:"Akdeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-12",name:"Lahmacun",city:"Adana",region:"Akdeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-13",name:"Cezerye — ev usulü",city:"Adana",region:"Akdeniz",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-14",name:"Turunç reçeli",city:"Adana",region:"Akdeniz",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-15",name:"Su böreği — hazır yufkayla ev uyarlaması",city:"Adana",region:"Akdeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-16",name:"Hayır (Kamhi) çorbası",city:"Adana",region:"Akdeniz",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adana-17",name:"Adana Karakuş Tatlısı",city:"Adana",region:"Akdeniz",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adana/"},
+{id:"import-adiyaman-1",name:"Mercimekli köfte",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Meze",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-2",name:"Besni tava",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-3",name:"Etsiz çiğ köfte",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Meze",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-4",name:"İçli köfte",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-5",name:"Pirpirim aşı",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-6",name:"Kavurmalı hıtap",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-7",name:"Burma kadayıf",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-8",name:"Ekşili köfte",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-9",name:"Tarhana çorbası",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-10",name:"Dövme çorbası",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-11",name:"İç pilav",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-12",name:"Mercimekli bulgur pilavı",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-13",name:"Bazlama",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-14",name:"Şıllık",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-15",name:"Heside",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-adiyaman-16",name:"Aşure",city:"Adıyaman",region:"Güneydoğu Anadolu",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/adiyaman/"},
+{id:"import-afyonkarahisar-1",name:"Bükme",city:"Afyonkarahisar",region:"Ege",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-2",name:"Kaymaklı ekmek kadayıfı — ev usulü",city:"Afyonkarahisar",region:"Ege",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-3",name:"Sucuklu yumurta",city:"Afyonkarahisar",region:"Ege",category:"Kahvaltı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-4",name:"Keşkek — kaymaklı ev uyarlaması",city:"Afyonkarahisar",region:"Ege",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-5",name:"Afyon ağzıaçığı",city:"Afyonkarahisar",region:"Ege",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-6",name:"Sakala çarpan çorbası",city:"Afyonkarahisar",region:"Ege",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-7",name:"Patlıcan böreği",city:"Afyonkarahisar",region:"Ege",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-8",name:"Kaymaklı katmer",city:"Afyonkarahisar",region:"Ege",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-9",name:"Arabaşı çorbası",city:"Afyonkarahisar",region:"Ege",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-10",name:"Bazlama",city:"Afyonkarahisar",region:"Ege",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-11",name:"Pişi",city:"Afyonkarahisar",region:"Ege",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-12",name:"Patlıcan dolması",city:"Afyonkarahisar",region:"Ege",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-13",name:"Hünkâr beğendi",city:"Afyonkarahisar",region:"Ege",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-14",name:"Şakşuka",city:"Afyonkarahisar",region:"Ege",category:"Meze",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-15",name:"Zülbiye",city:"Afyonkarahisar",region:"Ege",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-afyonkarahisar-16",name:"İrmik helvası",city:"Afyonkarahisar",region:"Ege",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/afyonkarahisar/"},
+{id:"import-agri-1",name:"Abdigör köftesi",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-2",name:"Haşıl",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-3",name:"Kete",city:"Ağrı",region:"Doğu Anadolu",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-4",name:"Cevizli erişte",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-5",name:"Ayran aşı",city:"Ağrı",region:"Doğu Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-6",name:"Sac kavurma",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-7",name:"Pişi",city:"Ağrı",region:"Doğu Anadolu",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-8",name:"Un helvası",city:"Ağrı",region:"Doğu Anadolu",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-9",name:"Evelik çorbası",city:"Ağrı",region:"Doğu Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-10",name:"Kelecoş",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-11",name:"Mercimekli bulgur pilavı",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-12",name:"Nohutlu pilav",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-13",name:"Bozbaş",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-14",name:"Tandır kebabı",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-15",name:"Çiriş yemeği",city:"Ağrı",region:"Doğu Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-agri-16",name:"Tandır ekmeği — tavada ev uyarlaması",city:"Ağrı",region:"Doğu Anadolu",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/agri/"},
+{id:"import-amasya-1",name:"Bakla dolması",city:"Amasya",region:"Karadeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-2",name:"Amasya çöreği",city:"Amasya",region:"Karadeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-3",name:"Toyga çorbası",city:"Amasya",region:"Karadeniz",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-4",name:"Etli bamya",city:"Amasya",region:"Karadeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-5",name:"Keşkek — Amasya usulünden ev uyarlaması",city:"Amasya",region:"Karadeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-6",name:"Patlıcan pehli",city:"Amasya",region:"Karadeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-7",name:"Kalburabastı",city:"Amasya",region:"Karadeniz",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-8",name:"Cevizli katmer",city:"Amasya",region:"Karadeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-9",name:"Sakala çarpan çorbası",city:"Amasya",region:"Karadeniz",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-10",name:"Ciğer sarma",city:"Amasya",region:"Karadeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-11",name:"Madımak yemeği",city:"Amasya",region:"Karadeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-12",name:"Mumbar dolması",city:"Amasya",region:"Karadeniz",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-13",name:"Fırın sütlaç",city:"Amasya",region:"Karadeniz",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-14",name:"Pişi",city:"Amasya",region:"Karadeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-15",name:"Haşhaşlı çörek",city:"Amasya",region:"Karadeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-amasya-16",name:"Su böreği — hazır yufkayla ev uyarlaması",city:"Amasya",region:"Karadeniz",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/amasya/"},
+{id:"import-ankara-2",name:"Beypazarı güveci — ev usulü",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-3",name:"Beypazarı kurusu",city:"Ankara",region:"İç Anadolu",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-4",name:"Öllüğün körü",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-5",name:"Bazlama",city:"Ankara",region:"İç Anadolu",category:"Hamur işi",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-6",name:"İnceğiz çorbası",city:"Ankara",region:"İç Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-7",name:"Sebzeli bulgur pilavı",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-8",name:"Ankara höşmerimi",city:"Ankara",region:"İç Anadolu",category:"Tatlı",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-9",name:"Calla",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-10",name:"Orman kebabı",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-11",name:"Sac kavurma",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-12",name:"Sızgıt — taze tüketim için",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-13",name:"Ev usulü yaprak döner",city:"Ankara",region:"İç Anadolu",category:"Ana yemek",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-14",name:"Arabaşı çorbası",city:"Ankara",region:"İç Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-15",name:"Düğün çorbası",city:"Ankara",region:"İç Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"},
+{id:"import-ankara-16",name:"Toyga çorbası",city:"Ankara",region:"İç Anadolu",category:"Çorba",emoji:"🍽️",servings:4,time:"Kaynakta belirtiliyor",ingredients:["Malzeme listesi için kaynak sayfasını açın."],steps:["Bu katalog kaydıdır; tarifin malzemeleri ve yapılışı kaynak sayfasında incelenebilir."],sourceUrl:"https://yoreseltatlaratlasi.com/sehirler/ankara/"}
+];
+
+const worldRecipes = [
+{id:"pizza",name:"Margherita pizza",country:"İtalya",emoji:"🍕",servings:2,time:"35 dk",ingredients:["2 pizza hamuru","150 g domates sosu","150 g mozzarella","Taze fesleğen","Zeytinyağı"],steps:["Hamuru yuvarlak açın.","Domates sosunu ince tabaka halinde yayın.","Mozzarella parçalarını yerleştirin.","Çok sıcak fırında hamur pişip peynir eriyene kadar pişirin.","Fesleğen ve zeytinyağıyla tamamlayın."]},
+{id:"sushi",name:"Sebzeli maki sushi",country:"Japonya",emoji:"🍣",servings:3,time:"50 dk",ingredients:["2 su bardağı sushi pirinci","3 su bardağı su","3 yemek kaşığı pirinç sirkesi","Nori yaprağı","Salatalık ve avokado"],steps:["Pirinci berrak su çıkana kadar yıkayıp suyla pişirin.","Pirinç sirkesini karıştırıp pirinci soğutun.","Nori yaprağını bambu hasıra serin; pirinci ince yayın.","Sebzeleri şerit kesip ortaya yerleştirin.","Sıkıca sarıp ıslak bıçakla dilimleyin."]},
+{id:"tacos",name:"Sebzeli taco",country:"Meksika",emoji:"🌮",servings:4,time:"25 dk",ingredients:["8 küçük tortilla","1 kutu haşlanmış siyah fasulye","1 avokado","1 domates","Mısır","Lime suyu ve kişniş"],steps:["Fasulyeleri tavada baharatlarla ısıtın.","Domates ve avokadoyu küp doğrayın.","Tortillaları tavada ısıtın.","İçlerine fasulye, sebze ve mısır paylaştırın.","Lime suyu ve kişnişle servis edin."]},
+{id:"ratatouille",name:"Ratatouille",country:"Fransa",emoji:"🍅",servings:4,time:"60 dk",ingredients:["1 patlıcan","1 kabak","1 kırmızı biber","3 domates","1 soğan","Zeytinyağı, kekik, sarımsak"],steps:["Sebzeleri ince ve benzer kalınlıkta dilimleyin.","Soğan ve sarımsağı zeytinyağında yumuşatın.","Sebzeleri fırın kabına dönüşümlü dizin.","Üzerine zeytinyağı ve kekik gezdirin.","Fırında sebzeler yumuşayana kadar pişirin."]},
+{id:"pasta",name:"Spaghetti aglio e olio",country:"İtalya",emoji:"🍝",servings:2,time:"20 dk",ingredients:["200 g spagetti","3 diş sarımsak","4 yemek kaşığı zeytinyağı","Pul biber","Maydanoz"],steps:["Makarnayı tuzlu suda paketteki süreye göre haşlayın.","Sarımsağı ince dilimleyip zeytinyağında yakmadan çevirin.","Pul biber ekleyin.","Makarnayı az haşlama suyuyla tavaya alın.","Maydanozla harmanlayıp servis edin."]},
+{id:"falafel",name:"Falafel",country:"Levant",emoji:"🧆",servings:4,time:"35 dk + ıslatma",ingredients:["2 su bardağı kuru nohut (ıslatılmış)","1 soğan","2 diş sarımsak","Maydanoz","Kimyon, kişniş, tuz"],steps:["Nohudu bir gece ıslatıp süzün; haşlamayın.","Nohut, soğan, sarımsak, maydanoz ve baharatları rondoda iri taneli çekin.","Karışımı kısa süre dinlendirin.","Küçük toplar veya yassı köfteler şekillendirin.","Önceden ısıtılmış fırında veya uygun yöntemle tamamen pişirin."]},
+{id:"padthai",name:"Pad Thai (sebzeli)",country:"Tayland",emoji:"🍜",servings:2,time:"30 dk",ingredients:["200 g pirinç eriştesi","1 yumurta","1 havuç","Taze soğan","2 yemek kaşığı soya sosu","Lime ve yer fıstığı"],steps:["Erişteyi paket talimatına göre yumuşatın.","Sebzeleri ince şerit doğrayın.","Tavada sebzeleri soteleyip yumurtayı ekleyerek pişirin.","Erişte ve soya sosunu ilave edip harmanlayın.","Lime ve yer fıstığıyla servis edin."]},
+{id:"greeksalad",name:"Yunan salatası",country:"Yunanistan",emoji:"🥗",servings:3,time:"15 dk",ingredients:["3 domates","1 salatalık","1 kırmızı soğan","Zeytin","100 g beyaz peynir","Zeytinyağı ve kekik"],steps:["Domates, salatalık ve soğanı iri doğrayın.","Zeytinleri ekleyin.","Peyniri üstüne yerleştirin.","Zeytinyağı ve kekikle tatlandırıp servis edin."]},
+{id:"pancake",name:"Amerikan pankek",country:"ABD",emoji:"🥞",servings:4,time:"25 dk",ingredients:["1,5 su bardağı un","1 su bardağı süt","1 yumurta","1 yemek kaşığı şeker","1 tatlı kaşığı kabartma tozu"],steps:["Kuru malzemeleri bir kapta karıştırın.","Süt ve yumurtayı ekleyip pürüzsüz olana kadar karıştırın.","Hafif yağlanmış tavaya küçük kepçeler dökün.","Üstte kabarcıklar oluşunca çevirip diğer yüzünü pişirin.","Meyve veya yoğurtla servis edin."]},
+{id:"kimchi",name:"Kimchi (Kore usulü fermente lahana)",country:"Güney Kore",emoji:"🥬",servings:8,time:"Hazırlık 40 dk + fermantasyon",ingredients:["1 Çin lahanası","Tuz","Taze soğan","Sarımsak ve zencefil","Kore pul biberi","Az miktarda pirinç unu lapası"],steps:["Lahanayı parçalayıp tuzlayın; yumuşayınca bol suyla durulayıp süzün.","Sarımsak, zencefil, pul biber ve soğutulmuş pirinç lapasını karıştırın.","Sosu lahanaya ve taze soğana yedirin.","Temiz kavanoza hava boşluğu bırakarak bastırın.","Gıda güvenliği için uygun fermantasyon ve soğuk saklama koşullarını takip edin; koku veya görünümde bozulma varsa tüketmeyin."]}
+];
+
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const modal = document.getElementById("detailModal");
+function openModal(html){document.getElementById("modalContent").innerHTML=html;modal.classList.add("open");document.body.style.overflow="hidden";document.getElementById("modalClose").focus();}
+function closeModal(){modal.classList.remove("open");document.body.style.overflow="";}
+document.getElementById("modalClose").addEventListener("click",closeModal);
+modal.addEventListener("click",e=>{if(e.target===modal)closeModal();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
+
+function recipeCard(r,world=false){
+ const location=world?r.country:r.city+" • "+r.region;
+ return `<article class="food-card"><div class="food-visual" role="img" aria-label="${esc(r.name)}">${r.emoji||"🍽️"}</div><div class="food-body"><span class="pill">${world?esc(r.country):esc(r.category)}</span><h3>${esc(r.name)}</h3><p>${esc(location)}</p><div class="food-meta">⏱ ${esc(r.time)} &nbsp; • &nbsp; ${r.servings} porsiyon</div><button class="btn btn-primary btn-small" data-recipe="${esc(r.id)}" data-world="${world}">Tarifi incele</button></div></article>`;
+}
+function showRecipe(r,world=false){
+ openModal(`<div class="kicker">${world?"Dünya mutfağı • "+esc(r.country):esc(r.region)+" • "+esc(r.city)}</div><div class="detail-hero">${r.emoji||"🍽️"}</div><h2 id="modalTitle">${esc(r.name)}</h2><p class="sub">⏱ ${esc(r.time)} &nbsp; • &nbsp; ${r.servings} porsiyon</p><div class="info-grid"><div class="info-card"><b>Ölçeklendirme</b><p>Tarif ${r.servings} porsiyon için düzenlenmiştir. Farklı porsiyonlarda malzemeleri aynı oranda uyarlayın.</p></div><div class="info-card"><b>Hazırlık notu</b><p>Malzemeleri hazırlayıp ölçün; pişirme sırasında gıda güvenliği kurallarına uyun.</p></div></div><h3>Malzemeler</h3><ul>${r.ingredients.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>Yapılışı</h3><ol>${r.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>${r.sourceUrl?`<p><a class="btn btn-outline" href="${esc(r.sourceUrl)}" target="_blank" rel="noopener noreferrer">Kaynak tarif sayfasını aç ↗</a></p>`:""}<div class="notice">Pişirme süreleri ekipmana ve malzeme boyutuna göre değişebilir. Et, tavuk, balık ve yumurta gibi ürünlerin güvenli biçimde tamamen piştiğinden emin olun.</div>`);
+}
+function fillSelect(id,values,label){const el=document.getElementById(id);[...new Set(values)].sort((a,b)=>a.localeCompare(b,"tr")).forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;el.appendChild(o);});}
+fillSelect("trRegion",turkishRecipes.map(x=>x.region));
+fillSelect("trCategory",turkishRecipes.map(x=>x.category));
+fillSelect("worldCountry",worldRecipes.map(x=>x.country));
+function renderTurkish(){
+ const q=document.getElementById("trSearch").value.toLocaleLowerCase("tr-TR"),reg=document.getElementById("trRegion").value,cat=document.getElementById("trCategory").value;
+ const arr=turkishRecipes.filter(r=>(r.name+" "+r.city+" "+r.region+" "+r.category).toLocaleLowerCase("tr-TR").includes(q)&&(!reg||r.region===reg)&&(!cat||r.category===cat));
+ document.getElementById("trGrid").innerHTML=arr.length?arr.map(r=>recipeCard(r)).join(""):`<div class="empty">Bu aramayla eşleşen tarif bulunamadı.</div>`;
+ document.getElementById("trCount").textContent=`${arr.length} / ${turkishRecipes.length} tarif`;
+}
+function renderWorld(){
+ const q=document.getElementById("worldSearch").value.toLocaleLowerCase("tr-TR"),country=document.getElementById("worldCountry").value;
+ const arr=worldRecipes.filter(r=>(r.name+" "+r.country).toLocaleLowerCase("tr-TR").includes(q)&&(!country||r.country===country));
+ document.getElementById("worldGrid").innerHTML=arr.length?arr.map(r=>recipeCard(r,true)).join(""):`<div class="empty">Bu aramayla eşleşen yemek bulunamadı.</div>`;
+ document.getElementById("worldCount").textContent=`${arr.length} / ${worldRecipes.length} yemek`;
+}
+document.getElementById("trSearch").addEventListener("input",renderTurkish);
+
+const trOnlineBox=document.getElementById("trOnlineResults");
+let trOnlineTimer=null, trOnlineController=null, trOnlineLastQuery="";
+async function searchTurkishCuisineOnline(){
+  const query=document.getElementById("trSearch").value.trim();
+  if(query.length<2){
+    trOnlineBox.innerHTML='<p class="sub">Çevrim içi araştırma için en az 2 karakter yaz.</p>';
+    return;
+  }
+  if(query===trOnlineLastQuery)return;
+  trOnlineLastQuery=query;
+  if(trOnlineController)trOnlineController.abort();
+  trOnlineController=new AbortController();
+  trOnlineBox.textContent="İnternet kaynakları aranıyor…";
+  try{
+    const url="https://tr.wikipedia.org/w/api.php?action=query&list=search&srsearch="+encodeURIComponent(query+" yemek OR mutfak OR yemek tarifi")+"&format=json&origin=*&srlimit=6&utf8=1";
+    const response=await fetch(url,{signal:trOnlineController.signal});
+    if(!response.ok)throw new Error("Kaynak yanıt vermedi");
+    const data=await response.json();
+    const results=(data.query&&data.query.search)||[];
+    trOnlineBox.replaceChildren();
+    if(!results.length){
+      const p=document.createElement("p");p.className="sub";p.textContent="Bu aramayla çevrim içi kaynak bulunamadı. Başka bir kelime deneyebilirsin.";trOnlineBox.appendChild(p);
+    }else{
+      const intro=document.createElement("p");intro.className="sub";intro.textContent="Türkçe Vikipedi arama sonuçları — ayrıntılar için kaynak başlığına dokun.";trOnlineBox.appendChild(intro);
+      results.forEach(item=>{
+        const card=document.createElement("article");card.className="panel";card.style.cssText="padding:12px;margin:10px 0";
+        const title=document.createElement("a");title.href="https://tr.wikipedia.org/wiki/"+encodeURIComponent(item.title.replace(/ /g,"_"));title.target="_blank";title.rel="noopener noreferrer";title.textContent=item.title;title.style.fontWeight="700";
+        const snippet=document.createElement("p");snippet.className="sub";snippet.textContent=(item.snippet||"").replace(/<[^>]*>/g," ").replace(/&quot;/g,'"').replace(/&#039;/g,"'").replace(/&amp;/g,"&");
+        card.append(title,snippet);trOnlineBox.appendChild(card);
+      });
+    }
+    const more=document.createElement("a");more.href="https://www.google.com/search?q="+encodeURIComponent(query+" Türk mutfağı yemek tarifi");more.target="_blank";more.rel="noopener noreferrer";more.textContent="Web'de daha fazla sonuç ara ↗";more.style.fontWeight="700";trOnlineBox.appendChild(more);
+  }catch(error){
+    if(error.name==="AbortError")return;
+    trOnlineBox.replaceChildren();
+    const p=document.createElement("p");p.className="sub";p.textContent="Çevrim içi arama şu anda çalışmadı. İnternet bağlantısını kontrol et veya Google'da ara: ";
+    const a=document.createElement("a");a.href="https://www.google.com/search?q="+encodeURIComponent(query+" Türk mutfağı");a.target="_blank";a.rel="noopener noreferrer";a.textContent="Google sonuçlarını aç ↗";
+    p.appendChild(a);trOnlineBox.appendChild(p);
+  }
+}
+document.getElementById("trSearch").addEventListener("input",()=>{
+  trOnlineLastQuery="";
+  clearTimeout(trOnlineTimer);
+  trOnlineTimer=setTimeout(searchTurkishCuisineOnline,550);
+});
+
+document.getElementById("trRegion").addEventListener("change",renderTurkish);
+document.getElementById("trCategory").addEventListener("change",renderTurkish);
+document.getElementById("worldSearch").addEventListener("input",renderWorld);
+document.getElementById("worldCountry").addEventListener("change",renderWorld);
+document.addEventListener("click",e=>{const b=e.target.closest("[data-recipe]");if(!b)return;const data=b.dataset.world==="true"?worldRecipes:turkishRecipes;const r=data.find(x=>x.id===b.dataset.recipe);if(r)showRecipe(r,b.dataset.world==="true");});
+renderTurkish();renderWorld();
+
+/* Egzersiz içeriği: açıklamalar genel eğitim içindir; kişisel antrenman reçetesi değildir. */
+const movements = {
+home:[
+["Duvar şınavı","Göğüs • Omuz • Kol","🧍","Duvara dönük durun, ellerinizi omuz hizasında duvara yerleştirin. Gövdenizi düz tutarak dirsekleri kontrollü bükün ve itin.","Ayaklar kaymayan zeminde olsun; hareketi ağrısız aralıkta yapın.","Başlangıç"],
+["Sandalyeye otur-kalk","Bacak • Kalça","🪑","Sağlam ve kaymayan bir sandalyenin önünde durun. Kalçayı geriye göndererek kontrollü oturun, ayak tabanlarını yere basarak ayağa kalkın.","Sandalye duvara dayalı ve sabit olmalı; dizleri içeri düşürmeyin.","Başlangıç"],
+["Kalça köprüsü","Kalça • Gövde","🌉","Sırtüstü yatın, dizleri büküp ayakları yere koyun. Kalçayı kontrollü kaldırıp kısa süre bekleyin ve yavaşça indirin.","Belinizi aşırı çukurlaştırmayın; nefesinizi tutmayın.","Başlangıç"],
+["Bird-dog","Gövde • Sırt","🐦","Dört ayak pozisyonunda karşı kol ve bacağı uzatın. Kalçayı döndürmeden başlangıca dönüp taraf değiştirin.","Dengeyi koruyun; belde çökme veya dönme olmasın.","Başlangıç"],
+["Ayakta baldır yükseltme","Baldır","🦶","Denge için sabit bir yüzeyden destek alın. Topukları yavaşça kaldırıp kontrollü indirin.","Zıplamayın; hareketi kontrollü yapın.","Başlangıç"],
+["Yerde gövde rotasyonu","Hareketlilik","🧘","Yan yatışta dizleri bükün, kolları öne uzatın. Üst kolu yavaşça geriye açıp gövdeyi rahat aralıkta döndürün.","Zorlayarak esnetmeyin; ağrı olursa durun.","Başlangıç"]
+],
+gym:[
+["Göğüs makinesi","Göğüs","🏋️","Koltuk ve tutacakları vücut ölçünüze göre ayarlayın. Sırtınızı dayayıp tutacakları kontrollü itin ve geri getirin.","Makine ayarını görevli eğitmenle kontrol edin; hareketi sarsmadan yapın.","Orta"],
+["Lat pulldown","Sırt","↘️","Makineye oturup uyluk pedini ayarlayın. Barı göğsün üst bölümüne doğru kontrollü çekip yavaşça bırakın.","Barı ense arkasına çekmeyin; gövdeyi geriye savurmayın.","Orta"],
+["Oturur kürek makinesi","Sırt","🚣","Göğsü açık tutup tutacakları gövdeye doğru çekin; kürek kemiklerini kontrollü yaklaştırıp geri uzatın.","Belinizi yuvarlamayın ve ağırlığı sarsarak çekmeyin.","Orta"],
+["Hafif dirençli omuz dış rotasyonu","Omuz çevresi","🔄","Dirseği gövde yanında tutun. Hafif dirençle ön kolu dışa doğru küçük ve kontrollü aralıkta hareket ettirin.","Omuzda ağrı varsa bırakın; uygun direnç için eğitmene danışın.","Başlangıç"],
+["Leg press","Bacak","🦵","Sırtınızı pedde destekleyin. Ayakları platforma yerleştirip dizleri kontrollü büküp itin.","Dizleri kilitlemeyin; derinliği rahat hareket aralığında tutun ve eğitmen gözetimi alın.","Orta"],
+["Kablo triceps itişi","Kol","💪","Dirsekleri gövde yanında sabit tutup tutacağı aşağı doğru kontrollü itin; yavaşça başlangıca dönün.","Omuzları kaldırmayın; uygun makine ayarı için eğitmenden yardım alın.","Orta"]
+]};
+const fitnessContent=document.getElementById("fitnessContent");
+function renderFitness(tab="home"){
+ document.querySelectorAll("[data-fit-tab]").forEach(b=>b.classList.toggle("active",b.dataset.fitTab===tab));
+ if(tab==="dashboard"){renderDashboard();
+ }else if(tab==="weekly"){
+ fitnessContent.innerHTML=`<div class="panel" style="padding:20px"><h3>Örnek haftalık hareket düzeni</h3><p class="sub">Bu çizelge esnek bir örnektir; yaşa, deneyime, sağlık durumuna ve günlük aktiviteye göre değişebilir. Her gün yoğun egzersiz yapmak gerekmez.</p><div class="plan">${[["Pazartesi","Keyifli yürüyüş ve rahat hareketlilik"],["Salı","Teknik odaklı, hafif vücut ağırlığı hareketleri"],["Çarşamba","Dinlenme veya hafif açık hava etkinliği"],["Perşembe","Denge, koordinasyon ve hareketlilik"],["Cuma","Sevilen bir spor veya oyun"],["Cumartesi","Aile/arkadaşlarla aktif zaman"],["Pazar","Dinlenme ve rahat esneme"]].map(d=>`<div class="day"><b>${d[0]}</b><span>${d[1]}</span></div>`).join("")}</div></div>`;
+ }else if(tab==="safety"){
+ fitnessContent.innerHTML=`<div class="info-grid"><article class="info-card"><h3>Isınma</h3><p>Harekete başlamadan önce birkaç dakika rahat tempolu yürüyüş ve eklem hareketleriyle vücudu hazırlayın.</p></article><article class="info-card"><h3>Teknik</h3><p>Önce hareketin doğru biçimini öğrenin. Zorlayıcı yükler veya hızlı tekrarlar yerine kontrollü ve rahat hareket aralığına odaklanın.</p></article><article class="info-card"><h3>Dinlenme</h3><p>Uyku ve dinlenme hareketin parçasıdır. Yorgunlukta ara verin; her gün aynı kas gruplarını zorlamayın.</p></article><article class="info-card"><h3>Uyarı işaretleri</h3><p>Ağrı, baş dönmesi, nefes darlığı veya kendini iyi hissetmeme durumunda egzersizi durdurup bir yetişkine ve sağlık uzmanına haber verin.</p></article><article class="info-card"><h3>Gözetim</h3><p>Spor salonundaki ekipmanları eğitmen veya görevli desteğiyle öğrenin. Bilmediğiniz makineleri tek başınıza denemeyin.</p></article><article class="info-card"><h3>Su ve ortam</h3><p>Uygun kıyafet ve kaymayan zemin kullanın. Egzersiz sırasında su içmeyi ve ortamın havalandırılmasını ihmal etmeyin.</p></article></div>`;
+ }else{
+ const arr=movements[tab]||movements.home;
+ fitnessContent.innerHTML=`<div class="toolbar"><select class="field" id="moveCategory"><option value="">Bütün kas grupları</option>${[...new Set(arr.map(x=>x[1]))].map(x=>`<option>${x}</option>`).join("")}</select><select class="field" id="moveLevel"><option value="">Bütün seviyeler</option><option>Başlangıç</option><option>Orta</option></select></div><div class="grid" id="moveGrid">${arr.map((m,i)=>moveCard(m,i)).join("")}</div>`;
+ document.getElementById("moveCategory").addEventListener("change",filterMoves);
+ document.getElementById("moveLevel").addEventListener("change",filterMoves);
+ }
+}
+function moveCard(m,i){return `<article class="move-card" data-category="${esc(m[1])}" data-level="${esc(m[5])}"><div class="move-top"><div class="move-icon">${m[2]}</div><div><h3>${esc(m[0])}</h3><div class="meta">${esc(m[1])} • ${esc(m[5])}</div></div></div><p>${esc(m[3])}</p><p><b>Teknik notu:</b> ${esc(m[4])}</p></article>`;}
+function filterMoves(){const c=document.getElementById("moveCategory").value,l=document.getElementById("moveLevel").value;document.querySelectorAll("#moveGrid .move-card").forEach(el=>el.hidden=!!((c&&el.dataset.category!==c)||(l&&el.dataset.level!==l)));}
+document.querySelectorAll("[data-fit-tab]").forEach(b=>b.addEventListener("click",()=>renderFitness(b.dataset.fitTab)));
+renderFitness("home");
+
+
+/* FoodFit kişisel paneli: bilgiler yalnızca bu tarayıcıda saklanır. */
+const FF_KEY="foodfit_personal_v1";
+const defaultFF={profile:{name:"",goal:"Kuvvet ve hareket becerisi",level:"Başlangıç",days:"3",place:"Evde"},history:[],completed:{}};
+function ffLoad(){try{return {...defaultFF,...JSON.parse(localStorage.getItem(FF_KEY)||"{}")};}catch(e){return {...defaultFF};}}
+let ffData=ffLoad();
+function ffSave(){localStorage.setItem(FF_KEY,JSON.stringify(ffData));}
+const ffPlan=[
+ {day:"Pazartesi",title:"Hareket ve temel kuvvet",moves:"Sandalyeye kontrollü otur-kalk, duvar şınavı, bird-dog ve rahat tempolu yürüyüş."},
+ {day:"Çarşamba",title:"Denge ve tüm vücut",moves:"Yerinde adımlama, kalça köprüsü, duvar şınavı ve ayakta baldır yükseltme."},
+ {day:"Cuma",title:"Hareketlilik ve koordinasyon",moves:"Rahat tempolu yürüyüş, kedi-deve hareketi, denge çalışması ve hafif esneme."}
+];
+function ffDate(d){return new Date(d).toLocaleDateString("tr-TR",{day:"2-digit",month:"long",year:"numeric"});}
+function ffEscape(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+let ffCalendarDate=new Date();
+function ffLocalISO(d){const x=new Date(d);x.setMinutes(x.getMinutes()-x.getTimezoneOffset());return x.toISOString().slice(0,10);}
+function ffRenderCalendar(history){
+ const y=ffCalendarDate.getFullYear(),m=ffCalendarDate.getMonth();
+ const first=new Date(y,m,1),last=new Date(y,m+1,0);
+ const offset=(first.getDay()+6)%7;
+ const logs={}; history.forEach(x=>{logs[x.date]=(logs[x.date]||0)+1;});
+ const cells=[];
+ for(let i=0;i<offset;i++)cells.push(`<div class="ff-calendar-cell muted"></div>`);
+ for(let d=1;d<=last.getDate();d++){
+  const date=ffLocalISO(new Date(y,m,d)),n=logs[date]||0;
+  const today=date===ffLocalISO(new Date());
+  cells.push(`<div class="ff-calendar-cell ${n?"has-log":""} ${today?"today":""}" title="${n} kayıt">${d}${n?`<small>${n} çalışma</small>`:""}</div>`);
+ }
+ while(cells.length%7)cells.push(`<div class="ff-calendar-cell muted"></div>`);
+ return `<div class="ff-calendar-head"><button class="btn btn-outline btn-small" type="button" id="ffPrevMonth">←</button><b>${new Intl.DateTimeFormat("tr-TR",{month:"long",year:"numeric"}).format(first)}</b><button class="btn btn-outline btn-small" type="button" id="ffNextMonth">→</button></div><div class="ff-calendar">${["Pt","Sa","Ça","Pe","Cu","Ct","Pa"].map(x=>`<div class="ff-weekday">${x}</div>`).join("")}${cells.join("")}</div>`;
+}
+function ffRenderChart(history){
+ const now=new Date(),days=[];
+ for(let i=6;i>=0;i--){const d=new Date(now);d.setDate(now.getDate()-i);const key=ffLocalISO(d);days.push({key,label:new Intl.DateTimeFormat("tr-TR",{weekday:"short"}).format(d),count:history.filter(x=>x.date===key).length});}
+ const max=Math.max(1,...days.map(x=>x.count));
+ return `<div class="ff-chart">${days.map(x=>`<div class="ff-chart-col"><b>${x.count}</b><div class="ff-chart-bar-wrap"><div class="ff-chart-bar" style="height:${Math.max(3,x.count/max*100)}%"></div></div><small>${x.label}</small></div>`).join("")}</div><p class="sub">Son 7 gündeki kayıtlı antrenman sayısı. Bu grafik yalnızca senin eklediğin kayıtları gösterir.</p>`;
+}
+function renderDashboard(){
+ ffData=ffLoad();
+ const p=ffData.profile||defaultFF.profile;
+ const h=[...(ffData.history||[])].sort((a,b)=>b.date.localeCompare(a.date));
+ const weekStart=new Date();
+ weekStart.setHours(0,0,0,0);
+ weekStart.setDate(weekStart.getDate()-((weekStart.getDay()+6)%7));
+ const weekKey=ffLocalISO(weekStart);
+ const weekCompleted=ffData.completed||{};
+ const done=ffPlan.slice(0,Number(p.days)||3).filter(x=>weekCompleted[weekKey+"_"+x.day]).length;
+ const weeklyPercent=Math.round(done/Math.max(1,ffPlan.slice(0,Number(p.days)||3).length)*100);
+ const historyHTML=h.length?h.map((x,i)=>`<div class="history-item"><b>${ffEscape(x.title)}</b><small> · ${ffDate(x.date)}</small>${x.note?`<div class="sub">${ffEscape(x.note)}</div>`:""}<div class="history-controls"><button class="btn btn-outline btn-small" type="button" data-ff-edit="${i}">Düzenle</button><button class="btn btn-outline btn-small" type="button" data-ff-delete="${i}">Sil</button></div></div>`).join(""):`<div class="dash-empty">Henüz kayıt yok. İlk çalışmanı aşağıdan ekleyebilirsin.</div>`;
+ fitnessContent.innerHTML=`
+ <div class="dash-panel"><div class="kicker">Kişisel gelişim alanı</div><h3>Merhaba${p.name?", "+ffEscape(p.name):""}! 👋</h3><p class="sub">Antrenmanlarını kaydet, haftalık planını takip et ve geçmiş çalışmalarını burada gör.</p>
+ <form id="ffProfile" class="dash-form">
+ <label>Adın (isteğe bağlı)<input class="field" name="name" maxlength="40" value="${ffEscape(p.name)}" placeholder="Adını yaz"></label>
+ <label>Boy (cm, isteğe bağlı)<input class="field" name="height" type="number" min="1" max="250" step="1" value="${ffEscape(p.height||"")}" placeholder="Örn. 170"></label>
+ <label>Kilo (kg, isteğe bağlı)<input class="field" name="weight" type="number" min="1" max="300" step="0.1" value="${ffEscape(p.weight||"")}" placeholder="Örn. 65"></label>
+ <label>Hareket hedefin<select class="field" name="goal"><option ${p.goal==="Kuvvet ve hareket becerisi"?"selected":""}>Kuvvet ve hareket becerisi</option><option ${p.goal==="Genel kondisyon"?"selected":""}>Genel kondisyon</option><option ${p.goal==="Hareketlilik ve denge"?"selected":""}>Hareketlilik ve denge</option></select></label>
+ <label>Deneyim düzeyi<select class="field" name="level"><option ${p.level==="Başlangıç"?"selected":""}>Başlangıç</option><option ${p.level==="Orta"?"selected":""}>Orta</option></select></label>
+ <label>Haftalık gün<select class="field" name="days"><option value="2" ${p.days==="2"?"selected":""}>2 gün</option><option value="3" ${p.days==="3"?"selected":""}>3 gün</option><option value="4" ${p.days==="4"?"selected":""}>4 gün</option></select></label>
+ <label>Çalışma ortamı<select class="field" name="place"><option ${p.place==="Evde"?"selected":""}>Evde</option><option ${p.place==="Spor salonu"?"selected":""}>Spor salonu</option></select></label>
+ <div class="dash-actions"><button class="btn btn-primary" type="submit">Profili kaydet</button></div></form></div>
+ <div class="dashboard-grid"><div class="dash-stat"><span class="sub">Kaydedilen antrenman</span><strong>${h.length}</strong><small>Geçmiş kayıtların</small></div><div class="dash-stat"><span class="sub">Haftalık hedef</span><strong>${p.days}</strong><small>Planlanan hareket günü</small></div><div class="dash-stat"><span class="sub">Bu haftaki ilerleme</span><strong>${weeklyPercent}%</strong><small>${done} / ${ffPlan.slice(0,Number(p.days)||3).length} gün tamamlandı</small></div></div>
+ <div class="dash-layout"><div>
+ <div class="dash-panel"><h3>Bu haftaki hareket planım</h3><p class="sub">Esnek örnek plan. Rahatına göre ara ver; ağrı veya rahatsızlık hissedersen dur.</p>${ffPlan.slice(0,Number(p.days)||3).map(x=>`<div class="dash-row"><div><b>${x.day} · ${x.title}</b><small>${x.moves}</small></div><button class="btn btn-small ${weekCompleted[weekKey+"_"+x.day]?"btn-outline":"btn-primary"}" data-ff-done="${x.day}">${weekCompleted[weekKey+"_"+x.day]?"Tamamlandı":"Tamamladım"}</button></div>`).join("")}</div>
+ <div class="dash-panel"><h3>Antrenman geçmişim</h3>${historyHTML}</div>
+ <div class="dash-panel"><h3>Aylık takvim</h3>${ffRenderCalendar(h)}</div>
+ </div><div>
+ <div class="dash-panel"><h3>Son 7 günün özeti</h3>${ffRenderChart(h)}</div>
+ <div class="dash-panel"><h3>Yeni antrenman kaydet</h3><form id="ffLog" class="dash-form" style="grid-template-columns:1fr"><label>Antrenman adı<input class="field" name="title" maxlength="70" required placeholder="Örn. Evde temel hareketler"></label><label>Tarih<input class="field" name="date" type="date" value="${ffLocalISO(new Date())}" required></label><label>Kısa not (isteğe bağlı)<input class="field" name="note" maxlength="120" placeholder="Nasıl geçti? (isteğe bağlı)"></label><button class="btn btn-primary" type="submit">Geçmişe ekle</button></form></div>
+ <div class="dash-panel"><h3>Şu anki profilim</h3><div class="dash-row"><span>Boy</span><b>${p.height?ffEscape(p.height)+" cm":"Belirtilmedi"}</b></div><div class="dash-row"><span>Kilo</span><b>${p.weight?ffEscape(p.weight)+" kg":"Belirtilmedi"}</b></div><div class="dash-row"><span>Hedef</span><b>${ffEscape(p.goal)}</b></div><div class="dash-row"><span>Seviye</span><b>${ffEscape(p.level)}</b></div><div class="dash-row"><span>Ortam</span><b>${ffEscape(p.place)}</b></div><p class="sub">Boy ve kilo isteğe bağlı profil bilgileridir; bunlardan sağlık, beden veya kilo hedefi hesaplanmaz.</p></div>
+ <div class="dash-panel"><h3>Verilerimi yedekle</h3><p class="sub">Kayıtlarını JSON dosyası olarak indir veya daha önce aldığın yedeği geri yükle.</p><div class="dash-actions"><button class="btn btn-primary btn-small" type="button" id="ffExport">Yedeği indir</button><label class="btn btn-outline btn-small" for="ffImport">Yedek yükle</label><input id="ffImport" type="file" accept="application/json,.json" hidden></div><p class="sub" id="ffBackupStatus" aria-live="polite"></p></div>
+ </div></div><div class="notice">Bilgi: Kayıtlar yalnızca kullandığın tarayıcıda saklanır. Site verilerini temizlersen kayıtlar silinebilir; başka cihazlara aktarılmaz. Yedek dosyanı güvenli bir yerde sakla. Bu sistem e-posta/şifre ile gerçek kullanıcı hesabı değildir.</div>`;
+ document.getElementById("ffProfile").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.currentTarget);ffData.profile={name:f.get("name").trim(),height:f.get("height").trim(),weight:f.get("weight").trim(),goal:f.get("goal"),level:f.get("level"),days:f.get("days"),place:f.get("place")};ffSave();renderDashboard();});
+ document.getElementById("ffLog").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.currentTarget);ffData.history.push({title:f.get("title").trim(),date:f.get("date"),note:f.get("note").trim()});ffSave();renderDashboard();});
+ fitnessContent.querySelectorAll("[data-ff-done]").forEach(b=>b.addEventListener("click",()=>{const k=weekKey+"_"+b.dataset.ffDone;ffData.completed[k]=!ffData.completed[k];ffSave();renderDashboard();}));
+ fitnessContent.querySelectorAll("[data-ff-delete]").forEach(b=>b.addEventListener("click",()=>{const i=Number(b.dataset.ffDelete);if(Number.isInteger(i)&&i>=0&&i<h.length&&confirm("Bu antrenman kaydını silmek istiyor musun?")){ffData.history.splice(i,1);ffSave();renderDashboard();}}));
+ fitnessContent.querySelectorAll("[data-ff-edit]").forEach(b=>b.addEventListener("click",()=>{const i=Number(b.dataset.ffEdit),item=h[i];if(!item)return;const title=prompt("Antrenman adını düzenle:",item.title);if(title===null)return;if(!title.trim()){alert("Antrenman adı boş bırakılamaz.");return;}const date=prompt("Tarihi YYYY-AA-GG biçiminde gir:",item.date);if(date===null)return;if(!/^\d{4}-\d{2}-\d{2}$/.test(date)){alert("Tarih biçimi geçersiz.");return;}const note=prompt("Kısa not:",item.note||"");if(note===null)return;item.title=title.trim().slice(0,70);item.date=date;item.note=note.trim().slice(0,120);ffData.history= h;ffSave();renderDashboard();}));
+ document.getElementById("ffPrevMonth").addEventListener("click",()=>{ffCalendarDate.setMonth(ffCalendarDate.getMonth()-1);renderDashboard();});
+ document.getElementById("ffNextMonth").addEventListener("click",()=>{ffCalendarDate.setMonth(ffCalendarDate.getMonth()+1);renderDashboard();});
+ document.getElementById("ffExport").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(ffData,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="foodfit-yedek-"+ffLocalISO(new Date())+".json";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);document.getElementById("ffBackupStatus").textContent="Yedek dosyası indirildi.";});
+ document.getElementById("ffImport").addEventListener("change",async e=>{const file=e.target.files[0];if(!file)return;try{const parsed=JSON.parse(await file.text());if(!parsed||typeof parsed!=="object"||!parsed.profile||!Array.isArray(parsed.history))throw new Error("Geçersiz yedek");ffData={...defaultFF,...parsed,profile:{...defaultFF.profile,...parsed.profile},history:parsed.history,completed:parsed.completed||{}};ffSave();renderDashboard();alert("Yedek başarıyla yüklendi.");}catch(err){alert("Yedek dosyası okunamadı. FoodFit tarafından oluşturulmuş geçerli bir JSON dosyası seç.");}finally{e.target.value="";}});
+}
+
+/* Öğün fikirleri: tıbbi/kişisel diyet planı değildir. */
+const mealIdeas={
+"Kahvaltı":[["Yulaf, yoğurt ve meyve","Süt ürünü; yulafın etiketinde gluten uyarısını kontrol edin.","vegetarian",["dairy","gluten"]],["Zeytin, peynir, yumurta, domates ve tam tahıllı ekmek","Çeşitli besin gruplarını bir araya getirir.","vegetarian",["dairy","egg","gluten"]],["Humus, domates, salatalık ve ekmek","Bitkisel protein ve sebze içerir.","vegan",["gluten"]]],
+"Öğle":[["Mercimek çorbası, salata ve yoğurt","Baklagil, sebze ve süt ürünü içerir.","vegetarian",["dairy"]],["Nohutlu bulgur kasesi ve cacık","Baklagil, tahıl ve yoğurt bir arada.","vegetarian",["gluten","dairy"]],["Sebzeli kuru fasulye ve pirinç pilavı","Bitkisel ağırlıklı öğün fikri.","vegan",[]]],
+"Akşam":[["Fırında balık, bulgur ve mevsim salatası","Balık ve tahıl ile sebze çeşitliliği.","all",["gluten"]],["Zeytinyağlı sebze yemeği, yoğurt ve ekmek","Sebze ve süt ürünü içerir.","vegetarian",["dairy","gluten"]],["Sebzeli nohut yemeği ve pirinç","Baklagil ve sebze ağırlıklı seçenek.","vegan",[]]],
+"Ara öğün":[["Mevsim meyvesi ve ceviz","Sert kabuklu yemiş içerir.","vegan",["nuts"]],["Yoğurt ve meyve","Süt ürünü içerir.","vegetarian",["dairy"]],["Havuç ve humus","Nohut ve tahin içerir; susam alerjisini de kontrol edin.","vegan",[]]]
+};
+let currentMeal="Kahvaltı";
+function renderMeal(){
+ const pref=document.getElementById("foodPref").value,allergy=document.getElementById("allergy").value;
+ const list=mealIdeas[currentMeal].filter(m=>(pref==="all"||m[2]===pref||m[2]==="all")&&(!allergy||!m[3].includes(allergy)));
+ document.getElementById("mealIdeas").innerHTML=`<h3>${currentMeal} için fikirler</h3><ul>${list.length?list.map(m=>`<li><b>${esc(m[0])}</b> — ${esc(m[1])}</li>`).join(""):"Bu filtrelerle eşleşen örnek bulunamadı."}</ul>`;
+ document.getElementById("filteredMeals").innerHTML=list.map(m=>`<article class="info-card"><h3>${esc(m[0])}</h3><p>${esc(m[1])}</p></article>`).join("")||`<div class="empty">Seçimlere uygun öğün fikri bulunamadı.</div>`;
+}
+document.querySelectorAll("[data-meal]").forEach(b=>b.addEventListener("click",()=>{currentMeal=b.dataset.meal;document.querySelectorAll("[data-meal]").forEach(x=>x.classList.toggle("active",x===b));renderMeal();}));
+document.getElementById("foodPref").addEventListener("change",renderMeal);
+document.getElementById("allergy").addEventListener("change",renderMeal);
+renderMeal();
+</script>
+
+<script>
+(function(){
+  const db = {
+    "Yumurta (haşlanmış)":[12.6,1.1,10.6,0],
+    "Yoğurt":[3.5,4.7,3.3,0],
+    "Beyaz peynir":[17,2,21,0],
+    "Tavuk (pişmiş)":[31,0,3.6,0],
+    "Somon (pişmiş)":[22,0,12,0],
+    "Mercimek (haşlanmış)":[9,20,0.4,7.9],
+    "Nohut (haşlanmış)":[8.9,27.4,2.6,7.6],
+    "Kuru fasulye (haşlanmış)":[8.7,23.7,0.5,6.4],
+    "Bulgur (pişmiş)":[3.1,18.6,0.2,4.5],
+    "Pirinç pilavı":[2.7,28,3,0.4],
+    "Yulaf":[16.9,66.3,6.9,10.6],
+    "Tam buğday ekmeği":[12,41,3.5,7],
+    "Muz":[1.1,22.8,0.3,2.6],
+    "Elma":[0.3,13.8,0.2,2.4],
+    "Ceviz":[15.2,13.7,65.2,6.7],
+    "Patates (haşlanmış)":[1.9,20.1,0.1,1.8],
+    "Domates":[0.9,3.9,0.2,1.2],
+    "Brokoli":[2.8,7,0.4,2.6]
+  };
+
+  const recipeIdeas = {
+    "Yumurta (haşlanmış)":["Yumurtalı tam buğday tost","Sebzeli omlet"],
+    "Yoğurt":["Yoğurtlu yulaf kasesi","Naneli cacık"],
+    "Beyaz peynir":["Peynirli sebzeli sandviç","Peynirli salata"],
+    "Tavuk (pişmiş)":["Tavuklu bulgur kasesi","Sebzeli tavuk sote"],
+    "Somon (pişmiş)":["Fırında somon ve sebze","Somonlu tahıl kasesi"],
+    "Mercimek (haşlanmış)":["Mercimek köftesi","Sebzeli mercimek çorbası"],
+    "Nohut (haşlanmış)":["Nohutlu bulgur salatası","Nohutlu sebze yemeği"],
+    "Kuru fasulye (haşlanmış)":["Zeytinyağlı kuru fasulye","Fasulyeli sebze salatası"],
+    "Bulgur (pişmiş)":["Domatesli bulgur pilavı","Bulgurlu yeşil mercimek salatası"],
+    "Pirinç pilavı":["Sebzeli pirinç pilavı","Nohutlu pilav"],
+    "Yulaf":["Muzlu yoğurtlu yulaf","Elmalı tarçınlı yulaf"],
+    "Tam buğday ekmeği":["Peynirli tost","Avokadolu sebzeli sandviç"],
+    "Muz":["Muzlu yulaf kasesi","Yoğurtlu meyve kasesi"],
+    "Elma":["Elmalı yulaf","Tarçınlı elma ve yoğurt"],
+    "Ceviz":["Cevizli mevsim salatası","Yoğurtlu cevizli yulaf"],
+    "Patates (haşlanmış)":["Fırında baharatlı patates","Patatesli sebze salatası"],
+    "Domates":["Domatesli bulgur","Mevsim salatası"],
+    "Brokoli":["Fırında brokoli","Yoğurtlu brokoli salatası"]
+  };
+  const searchInput=document.getElementById('foodSearchInput');
+  const searchResults=document.getElementById('foodSearchResults');
+  function renderFoodSearch(){
+    const q=(searchInput.value||'').trim().toLocaleLowerCase('tr-TR');
+    if(!q){searchResults.innerHTML='<p class="sub">Aramak için bir besin adı yaz.</p>';return}
+    const matches=Object.keys(db).filter(name=>name.toLocaleLowerCase('tr-TR').includes(q));
+    if(!matches.length){searchResults.innerHTML='<p class="sub">Bu adla eşleşen besin bulunamadı. Başka bir kelime deneyebilirsin.</p>';return}
+    searchResults.innerHTML=matches.map(name=>{
+      const v=db[name], ideas=recipeIdeas[name]||[];
+      return '<article class="panel" style="padding:14px;margin:10px 0">'
+        +'<h3 style="margin:0 0 8px">'+name+'</h3>'
+        +'<p class="sub">100 g için yaklaşık: Protein '+v[0]+' g · Karbonhidrat '+v[1]+' g · Yağ '+v[2]+' g · Lif '+v[3]+' g</p>'
+        +'<b>Yemek fikirleri</b><ul>'+ideas.map(x=>'<li>'+x+'</li>').join('')+'</ul>'
+        +'</article>';
+    }).join('');
+  }
+  searchInput.addEventListener('input',renderFoodSearch);
+
+  const key='foodfit_food_journal_v1';
+  const $=id=>document.getElementById(id);
+  const safeLoad=()=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}};
+  let items=safeLoad();
+  const n=x=>Number(x).toFixed(1);
+  function render(){
+    const totals=items.reduce((a,x)=>{['p','c','f','fiber'].forEach(k=>a[k]+=Number(x[k])||0);return a},{p:0,c:0,f:0,fiber:0});
+    $('journalTotals').innerHTML=[
+      ['Protein',totals.p],['Karbonhidrat',totals.c],['Yağ',totals.f],['Lif',totals.fiber]
+    ].map(([label,val])=>'<article class="info-card"><h3>'+label+'</h3><p>'+n(val)+' g</p></article>').join('');
+    const meals=['Kahvaltı','Öğle','Akşam','Ara öğün'];
+    $('journalEntries').innerHTML=meals.map(meal=>{
+      const rows=items.map((x,i)=>({...x,i})).filter(x=>x.meal===meal);
+      if(!rows.length)return '';
+      return '<div style="margin-top:18px"><h3>'+meal+'</h3>'+rows.map(x=>
+        '<div class="panel" style="padding:12px;margin:8px 0"><b>'+x.food+'</b> — '+x.grams+' g'
+        +'<p class="sub">Protein '+n(x.p)+' g · Karbonhidrat '+n(x.c)+' g · Yağ '+n(x.f)+' g · Lif '+n(x.fiber)+' g</p>'
+        +'<button type="button" class="btn journal-delete" data-index="'+x.i+'" aria-label="'+x.food+' kaydını sil">Sil</button></div>'
+      ).join('')+'</div>';
+    }).join('') || '<p class="sub">Henüz öğün kaydı eklenmedi.</p>';
+    $('journalEntries').querySelectorAll('.journal-delete').forEach(btn=>btn.addEventListener('click',()=>{
+      items.splice(Number(btn.dataset.index),1);save();render();
+    }));
+  }
+  function save(){try{localStorage.setItem(key,JSON.stringify(items))}catch(e){$('journalMessage').textContent='Tarayıcı kaydı yapılamadı. Depolama alanını kontrol et.'}}
+  $('journalAdd').addEventListener('click',()=>{
+    const food=$('journalFood').value, grams=Number($('journalGrams').value);
+    if(!food||!db[food]){$('journalMessage').textContent='Lütfen bir besin seç.';return}
+    if(!Number.isFinite(grams)||grams<1||grams>2000){$('journalMessage').textContent='Lütfen 1–2000 gram arasında geçerli bir miktar gir.';return}
+    const v=db[food].map(x=>x*grams/100);
+    items.push({meal:$('journalMeal').value,food,grams,p:v[0],c:v[1],f:v[2],fiber:v[3]});
+    save();render();$('journalFood').value='';$('journalGrams').value='';
+    $('journalMessage').textContent='Öğün kaydı eklendi.';
+  });
+  render();
+})();
+</script>
+
+</body>
+</html>
