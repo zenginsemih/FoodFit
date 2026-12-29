@@ -95,6 +95,41 @@ footer{margin-top:50px;padding:32px 0;text-align:center;border-top:1px solid var
 <article class="info-card"><div class="emoji">🍎</div><h3>Lif, vitamin ve mineraller</h3><p>Sebze, meyve, baklagil ve tam tahıllar lif sağlar. Farklı renklerde sebze ve meyvelere yer vermek çeşitliliği artırır.</p></article>
 <article class="info-card"><div class="emoji">💧</div><h3>Su ve günlük alışkanlıklar</h3><p>Gün boyunca düzenli su iç. Susama, hava koşulları ve hareketlilik ihtiyacı etkileyebilir. Öğün atlamayı veya katı kısıtlamaları hedefleme.</p></article>
 </div>
+
+<h3 style="margin:28px 0 12px">Yemek günlüğüm</h3>
+<div class="panel" style="padding:18px" id="foodJournal">
+  <p class="sub">Yediğin öğünleri kaydet; seçtiğin besinlerin yaklaşık protein, karbonhidrat, yağ ve lif bilgilerini görüntüle. Değerler ürüne ve hazırlanış biçimine göre değişebilir.</p>
+  <div class="toolbar">
+    <select class="field" id="journalMeal" aria-label="Öğün türü">
+      <option>Kahvaltı</option><option>Öğle</option><option>Akşam</option><option>Ara öğün</option>
+    </select>
+    <select class="field" id="journalFood" aria-label="Besin seç">
+      <option value="">Besin seç</option>
+      <option value="Yumurta (haşlanmış)">Yumurta (haşlanmış)</option>
+      <option value="Yoğurt">Yoğurt</option>
+      <option value="Beyaz peynir">Beyaz peynir</option>
+      <option value="Tavuk (pişmiş)">Tavuk (pişmiş)</option>
+      <option value="Somon (pişmiş)">Somon (pişmiş)</option>
+      <option value="Mercimek (haşlanmış)">Mercimek (haşlanmış)</option>
+      <option value="Nohut (haşlanmış)">Nohut (haşlanmış)</option>
+      <option value="Kuru fasulye (haşlanmış)">Kuru fasulye (haşlanmış)</option>
+      <option value="Bulgur (pişmiş)">Bulgur (pişmiş)</option>
+      <option value="Pirinç pilavı">Pirinç pilavı</option>
+      <option value="Yulaf">Yulaf</option>
+      <option value="Tam buğday ekmeği">Tam buğday ekmeği</option>
+      <option value="Muz">Muz</option><option value="Elma">Elma</option>
+      <option value="Ceviz">Ceviz</option><option value="Patates (haşlanmış)">Patates (haşlanmış)</option>
+      <option value="Domates">Domates</option><option value="Brokoli">Brokoli</option>
+    </select>
+    <input class="field" id="journalGrams" type="number" min="1" max="2000" step="1" placeholder="Miktar (gram)" inputmode="numeric">
+    <button class="btn" type="button" id="journalAdd">Öğüne ekle</button>
+  </div>
+  <p id="journalMessage" class="sub" role="status" aria-live="polite"></p>
+  <div class="info-grid" id="journalTotals" aria-live="polite"></div>
+  <div id="journalEntries"></div>
+  <p class="sub">Not: Bu günlük kalori veya kilo hedefi oluşturmaz. Besin değerleri yaklaşık bilgilendirme amaçlıdır.</p>
+</div>
+
 <h3 style="margin:28px 0 12px">Öğün fikirleri</h3>
 <div class="tabs" role="tablist" aria-label="Öğün seçimi"><button class="tab active" data-meal="Kahvaltı">Kahvaltı</button><button class="tab" data-meal="Öğle">Öğle</button><button class="tab" data-meal="Akşam">Akşam</button><button class="tab" data-meal="Ara öğün">Ara öğün</button></div>
 <div class="panel" style="padding:18px" id="mealIdeas" aria-live="polite"></div>
@@ -339,5 +374,66 @@ document.getElementById("foodPref").addEventListener("change",renderMeal);
 document.getElementById("allergy").addEventListener("change",renderMeal);
 renderMeal();
 </script>
+
+<script>
+(function(){
+  const db = {
+    "Yumurta (haşlanmış)":[12.6,1.1,10.6,0],
+    "Yoğurt":[3.5,4.7,3.3,0],
+    "Beyaz peynir":[17,2,21,0],
+    "Tavuk (pişmiş)":[31,0,3.6,0],
+    "Somon (pişmiş)":[22,0,12,0],
+    "Mercimek (haşlanmış)":[9,20,0.4,7.9],
+    "Nohut (haşlanmış)":[8.9,27.4,2.6,7.6],
+    "Kuru fasulye (haşlanmış)":[8.7,23.7,0.5,6.4],
+    "Bulgur (pişmiş)":[3.1,18.6,0.2,4.5],
+    "Pirinç pilavı":[2.7,28,3,0.4],
+    "Yulaf":[16.9,66.3,6.9,10.6],
+    "Tam buğday ekmeği":[12,41,3.5,7],
+    "Muz":[1.1,22.8,0.3,2.6],
+    "Elma":[0.3,13.8,0.2,2.4],
+    "Ceviz":[15.2,13.7,65.2,6.7],
+    "Patates (haşlanmış)":[1.9,20.1,0.1,1.8],
+    "Domates":[0.9,3.9,0.2,1.2],
+    "Brokoli":[2.8,7,0.4,2.6]
+  };
+  const key='foodfit_food_journal_v1';
+  const $=id=>document.getElementById(id);
+  const safeLoad=()=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return []}};
+  let items=safeLoad();
+  const n=x=>Number(x).toFixed(1);
+  function render(){
+    const totals=items.reduce((a,x)=>{['p','c','f','fiber'].forEach(k=>a[k]+=Number(x[k])||0);return a},{p:0,c:0,f:0,fiber:0});
+    $('journalTotals').innerHTML=[
+      ['Protein',totals.p],['Karbonhidrat',totals.c],['Yağ',totals.f],['Lif',totals.fiber]
+    ].map(([label,val])=>'<article class="info-card"><h3>'+label+'</h3><p>'+n(val)+' g</p></article>').join('');
+    const meals=['Kahvaltı','Öğle','Akşam','Ara öğün'];
+    $('journalEntries').innerHTML=meals.map(meal=>{
+      const rows=items.map((x,i)=>({...x,i})).filter(x=>x.meal===meal);
+      if(!rows.length)return '';
+      return '<div style="margin-top:18px"><h3>'+meal+'</h3>'+rows.map(x=>
+        '<div class="panel" style="padding:12px;margin:8px 0"><b>'+x.food+'</b> — '+x.grams+' g'
+        +'<p class="sub">Protein '+n(x.p)+' g · Karbonhidrat '+n(x.c)+' g · Yağ '+n(x.f)+' g · Lif '+n(x.fiber)+' g</p>'
+        +'<button type="button" class="btn journal-delete" data-index="'+x.i+'" aria-label="'+x.food+' kaydını sil">Sil</button></div>'
+      ).join('')+'</div>';
+    }).join('') || '<p class="sub">Henüz öğün kaydı eklenmedi.</p>';
+    $('journalEntries').querySelectorAll('.journal-delete').forEach(btn=>btn.addEventListener('click',()=>{
+      items.splice(Number(btn.dataset.index),1);save();render();
+    }));
+  }
+  function save(){try{localStorage.setItem(key,JSON.stringify(items))}catch(e){$('journalMessage').textContent='Tarayıcı kaydı yapılamadı. Depolama alanını kontrol et.'}}
+  $('journalAdd').addEventListener('click',()=>{
+    const food=$('journalFood').value, grams=Number($('journalGrams').value);
+    if(!food||!db[food]){$('journalMessage').textContent='Lütfen bir besin seç.';return}
+    if(!Number.isFinite(grams)||grams<1||grams>2000){$('journalMessage').textContent='Lütfen 1–2000 gram arasında geçerli bir miktar gir.';return}
+    const v=db[food].map(x=>x*grams/100);
+    items.push({meal:$('journalMeal').value,food,grams,p:v[0],c:v[1],f:v[2],fiber:v[3]});
+    save();render();$('journalFood').value='';$('journalGrams').value='';
+    $('journalMessage').textContent='Öğün kaydı eklendi.';
+  });
+  render();
+})();
+</script>
+
 </body>
 </html>
